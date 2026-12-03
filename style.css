@@ -1587,13 +1587,74 @@ main {
   flex-direction: column;
   align-items: center;
   overflow: hidden;
-  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  transition:
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease;
 }
 
 .product-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-8px);
   border-color: #2f921c;
-  box-shadow: 0 20px 42px rgba(47, 146, 28, 0.16), 0 8px 20px rgba(11, 62, 118, 0.1);
+  box-shadow: 0 24px 48px rgba(47, 146, 28, 0.18), 0 10px 24px rgba(11, 62, 118, 0.12);
+}
+
+/* Scroll-Triggered Directional Entrance for Our Products (only on scroll into #products) */
+.products-section.products-scroll-ready .products-header {
+  opacity: 0;
+  transform: translate3d(0, -28px, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.products-section.products-scroll-ready .product-card {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.products-section.products-scroll-ready .product-card:nth-child(1) {
+  transform: translate3d(-72px, 0, 0);
+  transition-delay: 0.08s;
+}
+
+.products-section.products-scroll-ready .product-card:nth-child(2) {
+  transform: translate3d(0, 62px, 0);
+  transition-delay: 0.2s;
+}
+
+.products-section.products-scroll-ready .product-card:nth-child(3) {
+  transform: translate3d(72px, 0, 0);
+  transition-delay: 0.32s;
+}
+
+.products-section.products-scroll-ready.is-in-view .products-header,
+.products-section.products-scroll-ready.is-in-view .product-card {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.products-section.products-scroll-ready.is-settled .product-card {
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease;
+  transition-delay: 0s;
+  will-change: auto;
+}
+
+.products-section.products-scroll-ready.is-settled .product-card:hover {
+  transform: translateY(-8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .products-section.products-scroll-ready .products-header,
+  .products-section.products-scroll-ready .product-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 .product-card-top {
@@ -1629,6 +1690,13 @@ main {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.04em;
+  transition: background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease;
+}
+
+.product-card:hover .product-tag {
+  background-color: #ebf9e6;
+  border-color: rgba(44, 134, 23, 0.35);
+  color: #1f7410;
 }
 
 .product-corner-swoosh {
@@ -1639,6 +1707,12 @@ main {
   height: 52px;
   pointer-events: none;
   z-index: 1;
+  transform-origin: bottom right;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .product-corner-swoosh {
+  transform: scale(1.12);
 }
 
 .product-image-wrap {
@@ -1652,6 +1726,11 @@ main {
   background: radial-gradient(circle at 50% 55%, rgba(124, 214, 52, 0.13) 0%, rgba(11, 62, 118, 0.05) 50%, transparent 72%);
   position: relative;
   z-index: 2;
+  transition: background 0.32s ease;
+}
+
+.product-card:hover .product-image-wrap {
+  background: radial-gradient(circle at 50% 55%, rgba(92, 206, 40, 0.22) 0%, rgba(11, 62, 118, 0.06) 54%, transparent 76%);
 }
 
 .product-image {
@@ -1660,11 +1739,12 @@ main {
   width: auto;
   object-fit: contain;
   filter: drop-shadow(0 10px 18px rgba(15, 23, 42, 0.14));
-  transition: transform 0.35s ease;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), filter 0.38s ease;
 }
 
 .product-card:hover .product-image {
-  transform: scale(1.04);
+  transform: scale(1.07) translateY(-4px);
+  filter: drop-shadow(0 16px 24px rgba(15, 42, 32, 0.2));
 }
 
 .product-model-name {
@@ -1719,6 +1799,13 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.28s ease, background 0.28s ease, color 0.28s ease;
+}
+
+.product-card:hover .product-spec-icon {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #56c927 0%, #278014 100%);
+  color: var(--white);
 }
 
 .product-spec-icon svg {
@@ -1766,6 +1853,7 @@ main {
   transition: transform 0.25s ease;
 }
 
+.product-card:hover .product-btn,
 .product-btn:hover {
   background: linear-gradient(135deg, #0b3e76 0%, #278014 100%);
   border-color: transparent;
@@ -1774,8 +1862,9 @@ main {
   box-shadow: 0 8px 22px rgba(11, 62, 118, 0.25);
 }
 
+.product-card:hover .product-btn svg,
 .product-btn:hover svg {
-  transform: translateX(3px);
+  transform: translateX(4px);
 }
 
 .product-btn:focus-visible {
@@ -3041,7 +3130,8 @@ main {
     0 12px 28px rgba(11, 62, 118, 0.08),
     0 4px 10px rgba(44, 134, 23, 0.08);
   transition:
-    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.28s ease,
     box-shadow 0.28s ease;
 }
@@ -3052,6 +3142,78 @@ main {
   box-shadow:
     0 20px 38px rgba(47, 146, 28, 0.16),
     0 8px 18px rgba(11, 62, 118, 0.1);
+}
+
+/* Scroll-Triggered Directional Entrance (Only when scrolled into #why-choose) */
+.why-choose-section.why-scroll-ready .why-header {
+  opacity: 0;
+  transform: translate3d(0, -28px, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.why-choose-section.why-scroll-ready .why-card {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(1) {
+  transform: translate3d(-64px, 0, 0);
+  transition-delay: 0.06s;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(2) {
+  transform: translate3d(0, -56px, 0);
+  transition-delay: 0.14s;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(3) {
+  transform: translate3d(0, 56px, 0);
+  transition-delay: 0.22s;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(4) {
+  transform: translate3d(0, -56px, 0);
+  transition-delay: 0.3s;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(5) {
+  transform: translate3d(0, 56px, 0);
+  transition-delay: 0.38s;
+}
+
+.why-choose-section.why-scroll-ready .why-card:nth-child(6) {
+  transform: translate3d(64px, 0, 0);
+  transition-delay: 0.46s;
+}
+
+.why-choose-section.why-scroll-ready.is-in-view .why-header,
+.why-choose-section.why-scroll-ready.is-in-view .why-card {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.why-choose-section.why-scroll-ready.is-settled .why-card {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+  transition-delay: 0s;
+  will-change: auto;
+}
+
+.why-choose-section.why-scroll-ready.is-settled .why-card:hover {
+  transform: translateY(-6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-section.why-scroll-ready .why-header,
+  .why-choose-section.why-scroll-ready .why-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 /* Crisp Clipped Bottom-Right Dual-Layer SVG Corner Swoosh */

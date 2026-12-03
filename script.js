@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeaderNavigation();
   initHeroSustainabilityJourney();
   initProductSpecsModal();
+  initScrollSectionReveals();
   initApplicationsShowcase();
   initTestimonialsSlider();
 });
@@ -1091,4 +1092,58 @@ function initTestimonialsSlider() {
   buildDots();
   applyTransform(false);
   startAutoplay();
+}
+
+/* ==========================================================================
+   6. Scroll-Triggered Directional Section Animations (#products & #why-choose)
+   ========================================================================== */
+function observeSectionReveal(sectionId, readyClass, settleDelayMs) {
+  const section = document.getElementById(sectionId);
+  if (!section) return;
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
+    section.classList.add('is-in-view', 'is-settled');
+    return;
+  }
+
+  section.classList.add(readyClass);
+
+  let settleTimer = null;
+
+  const triggerEntrance = () => {
+    if (section.classList.contains('is-in-view')) return;
+    window.requestAnimationFrame(() => {
+      section.classList.add('is-in-view');
+      settleTimer = window.setTimeout(() => {
+        section.classList.add('is-settled');
+      }, settleDelayMs);
+    });
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.18) {
+          triggerEntrance();
+          observer.unobserve(section);
+        }
+      });
+    },
+    {
+      threshold: [0.18],
+      rootMargin: '0px 0px -60px 0px',
+    }
+  );
+
+  observer.observe(section);
+
+  window.addEventListener('beforeunload', () => {
+    if (settleTimer !== null) window.clearTimeout(settleTimer);
+  });
+}
+
+function initScrollSectionReveals() {
+  observeSectionReveal('products', 'products-scroll-ready', 1100);
+  observeSectionReveal('why-choose', 'why-scroll-ready', 1250);
 }
