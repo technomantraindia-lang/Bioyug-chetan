@@ -920,7 +920,7 @@ function initApplicationsShowcase() {
 }
 
 /* ==========================================================================
-   5. Client Testimonials Section: Responsive Multi-Card Carousel
+   5. Client Testimonials Section: Seamless Infinite Circular Carousel
    ========================================================================== */
 function initTestimonialsSlider() {
   const carousel = document.getElementById('testiCarousel');
@@ -932,81 +932,112 @@ function initTestimonialsSlider() {
 
   if (!carousel || !viewport || !track) return;
 
-  const cards = Array.from(track.querySelectorAll('.testi-card'));
-  if (cards.length === 0) return;
+  const originalCards = Array.from(track.querySelectorAll('.testi-card'));
+  const total = originalCards.length;
+  if (total === 0) return;
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const INTERVAL_MS = 4500;
+  const CLONE_COUNT = Math.min(total, 4);
 
-  let perView = getPerView();
-  let maxIndex = Math.max(0, cards.length - perView);
-  let currentPage = maxIndex >= 1 && perView > 1 ? 1 : 0;
+  // Clone trailing cards to the start & leading cards to the end for seamless loop + edge peeks
+  const headClones = originalCards.slice(-CLONE_COUNT).map((card) => {
+    const clone = card.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    return clone;
+  });
+  const tailClones = originalCards.slice(0, CLONE_COUNT).map((card) => {
+    const clone = card.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    return clone;
+  });
+
+  headClones.reverse().forEach((clone) => track.insertBefore(clone, track.firstChild));
+  tailClones.forEach((clone) => track.appendChild(clone));
+
+  const allCards = Array.from(track.querySelectorAll('.testi-card'));
+  let trackIndex = CLONE_COUNT; // Starts at first real card with left & right peeks already filled
   let timer = null;
   let isHovering = false;
 
-  function getPerView() {
-    if (window.innerWidth <= 680) return 1;
-    if (window.innerWidth <= 1080) return 2;
-    return 3;
+  function getLogicalIndex(idx = trackIndex) {
+    return (((idx - CLONE_COUNT) % total) + total) % total;
   }
 
   function buildDots() {
     if (!dotsWrap) return;
     dotsWrap.innerHTML = '';
-    const totalPositions = maxIndex + 1;
-    for (let i = 0; i < totalPositions; i += 1) {
+    for (let i = 0; i < total; i += 1) {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'testi-dot';
-      btn.setAttribute('aria-label', `Show testimonial set ${i + 1}`);
+      btn.setAttribute('aria-label', `Show testimonial ${i + 1}`);
       btn.addEventListener('click', () => {
-        goTo(i);
+        goToLogical(i);
         restartAutoplay();
       });
       dotsWrap.appendChild(btn);
     }
   }
 
-  function updateSliderPosition() {
+  function applyTransform(animate = true) {
     const gap = parseFloat(window.getComputedStyle(track).gap) || 24;
-    const cardW = cards[0].offsetWidth;
-    const offsetPx = currentPage * (cardW + gap);
-    track.style.transform = `translate3d(-${offsetPx}px, 0, 0)`;
+    const cardW = allCards[0].offsetWidth;
+    const offsetPx = trackIndex * (cardW + gap);
+
+    if (!animate || prefersReducedMotion) {
+      track.style.transition = 'none';
+      track.style.transform = `translate3d(-${offsetPx}px, 0, 0)`;
+      void track.offsetWidth;
+      track.style.transition = '';
+    } else {
+      track.style.transform = `translate3d(-${offsetPx}px, 0, 0)`;
+    }
 
     if (dotsWrap) {
+      const activeDot = getLogicalIndex();
       Array.from(dotsWrap.children).forEach((dot, idx) => {
-        dot.classList.toggle('is-active', idx === currentPage);
+        dot.classList.toggle('is-active', idx === activeDot);
       });
     }
   }
 
-  function goTo(index) {
-    if (index > maxIndex) {
-      currentPage = 0;
-    } else if (index < 0) {
-      currentPage = maxIndex;
-    } else {
-      currentPage = index;
+  function normalizeBoundary() {
+    if (trackIndex >= CLONE_COUNT + total) {
+      trackIndex = CLONE_COUNT + getLogicalIndex(trackIndex);
+      applyTransform(false);
+    } else if (trackIndex < CLONE_COUNT) {
+      trackIndex = CLONE_COUNT + getLogicalIndex(trackIndex);
+      applyTransform(false);
     }
-    updateSliderPosition();
   }
 
+  function step(delta) {
+    normalizeBoundary();
+    trackIndex += delta;
+    applyTransform(true);
+  }
+
+  function goToLogical(logicalIdx) {
+    normalizeBoundary();
+    trackIndex = CLONE_COUNT + logicalIdx;
+    applyTransform(true);
+  }
+
+  track.addEventListener('transitionend', (e) => {
+    if (e.target !== track || e.propertyName !== 'transform') return;
+    normalizeBoundary();
+  });
+
   function handleResize() {
-    const nextPerView = getPerView();
-    if (nextPerView !== perView) {
-      perView = nextPerView;
-      maxIndex = Math.max(0, cards.length - perView);
-      if (currentPage > maxIndex) currentPage = maxIndex;
-      buildDots();
-    }
-    updateSliderPosition();
+    applyTransform(false);
   }
 
   function startAutoplay() {
     if (prefersReducedMotion) return;
     stopAutoplay();
     timer = window.setInterval(() => {
-      goTo(currentPage + 1);
+      step(1);
     }, INTERVAL_MS);
   }
 
@@ -1023,14 +1054,14 @@ function initTestimonialsSlider() {
 
   if (prevBtn) {
     prevBtn.addEventListener('click', () => {
-      goTo(currentPage - 1);
+      step(-1);
       restartAutoplay();
     });
   }
 
   if (nextBtn) {
     nextBtn.addEventListener('click', () => {
-      goTo(currentPage + 1);
+      step(1);
       restartAutoplay();
     });
   }
@@ -1058,6 +1089,6 @@ function initTestimonialsSlider() {
   }
 
   buildDots();
-  updateSliderPosition();
+  applyTransform(false);
   startAutoplay();
 }
