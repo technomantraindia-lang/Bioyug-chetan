@@ -903,11 +903,11 @@ main {
     0 12px 28px rgba(0, 0, 0, 0.52);
 }
 
-/* Stage Indicator & Pause/Play Control */
+/* Stage Indicator Pill */
 .hero-stage-bar-wrap {
   position: absolute;
   bottom: 22px;
-  right: clamp(22px, 3.2vw, 48px);
+  right: clamp(92px, 6.8vw, 118px);
   z-index: 5;
 }
 
@@ -919,7 +919,7 @@ main {
   backdrop-filter: blur(10px);
   border: 1px solid rgba(150, 242, 68, 0.32);
   border-radius: 9999px;
-  padding: 6px 8px 6px 14px;
+  padding: 7px 16px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
 }
 
@@ -967,47 +967,6 @@ main {
   font-weight: 500;
   color: rgba(242, 250, 240, 0.92);
   white-space: nowrap;
-}
-
-.hero-play-toggle {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: rgba(134, 230, 47, 0.16);
-  border: 1px solid rgba(150, 242, 68, 0.45);
-  color: #b5fa72;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  transition: background-color var(--transition), transform var(--transition);
-}
-
-.hero-play-toggle:hover {
-  background: rgba(134, 230, 47, 0.3);
-  transform: scale(1.06);
-}
-
-.hero-play-toggle:focus-visible {
-  outline: 2px solid #a8f85a;
-  outline-offset: 2px;
-}
-
-.hero-play-toggle svg {
-  width: 14px;
-  height: 14px;
-}
-
-.hero-play-toggle .icon-play {
-  display: none;
-}
-
-.hero-banner.is-paused .hero-play-toggle .icon-pause {
-  display: none;
-}
-
-.hero-banner.is-paused .hero-play-toggle .icon-play {
-  display: block;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -4794,5 +4753,446 @@ main {
 
   .footer-bottom-wave {
     height: 36px;
+  }
+}
+
+/* ==========================================================================
+   Global Floating WhatsApp Icon Button & Split-Card Enquiry Popup Modal
+   ========================================================================== */
+.floating-whatsapp-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 22px;
+  z-index: 95;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #2ee56e 0%, #19a84c 58%, #117a37 100%);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 14px 30px -6px rgba(17, 122, 55, 0.52),
+    0 0 0 4px rgba(37, 211, 102, 0.22);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.floating-whatsapp-btn:hover {
+  transform: translateY(-4px) scale(1.06);
+  box-shadow:
+    0 18px 36px -6px rgba(17, 122, 55, 0.62),
+    0 0 0 6px rgba(37, 211, 102, 0.28);
+}
+
+.floating-whatsapp-btn svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.enquiry-modal[hidden] {
+  display: none;
+}
+
+.enquiry-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.enquiry-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 26, 12, 0.68);
+  backdrop-filter: blur(6px);
+  animation: enquiryFadeIn 0.24s ease forwards;
+}
+
+@keyframes enquiryFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes enquiryPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Exact Contact Page Twin Green Bracket Wrapper + Pure White Inquiry Card */
+.enquiry-modal-dialog {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 740px;
+  padding: 10px;
+  animation: enquiryPopIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.enquiry-bracket {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #5fd028 0%, #319214 100%);
+  box-shadow: 0 10px 24px -10px rgba(45, 143, 18, 0.45);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.enquiry-bracket--tr {
+  top: 0;
+  right: 0;
+}
+
+.enquiry-bracket--bl {
+  bottom: 0;
+  left: 0;
+}
+
+.enquiry-card {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  border: 1.5px solid #cfe9c7;
+  border-radius: 22px;
+  padding: 32px 34px 30px;
+  box-shadow:
+    0 28px 64px -16px rgba(8, 34, 16, 0.36),
+    0 8px 22px rgba(45, 143, 18, 0.08);
+  max-height: calc(92vh - 20px);
+  overflow-y: auto;
+}
+
+.enquiry-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #dcead8;
+  background: #f4faf2;
+  color: #0b2c5c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.enquiry-close:hover {
+  background: #e1f4db;
+  color: #20760c;
+  transform: rotate(90deg);
+}
+
+.enquiry-close svg {
+  width: 18px;
+  height: 18px;
+}
+
+.enquiry-head {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding-right: 42px;
+}
+
+.enquiry-badge {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #e9f8e2;
+  border: 1px solid #cce9c3;
+  color: #38a51b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enquiry-badge svg {
+  width: 23px;
+  height: 23px;
+}
+
+.enquiry-title {
+  margin: 0 0 2px;
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2vw, 24px);
+  font-weight: 800;
+  color: #0b2c5c;
+  line-height: 1.2;
+}
+
+.enquiry-sub {
+  margin: 0;
+  font-size: 13.5px;
+  color: #546678;
+}
+
+.enquiry-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.enquiry-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.enquiry-field--full {
+  grid-column: 1 / -1;
+}
+
+.enquiry-field-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: #eff9eb;
+  color: #48bc21;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.enquiry-field--textarea .enquiry-field-icon {
+  top: 12px;
+  transform: none;
+}
+
+.enquiry-field-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.enquiry-field input,
+.enquiry-field select,
+.enquiry-field textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 13.8px;
+  color: #162b3d;
+  background: #fbfdfb;
+  border: 1.5px solid #d3e5d0;
+  border-radius: 12px;
+  padding: 12.5px 16px 12.5px 48px;
+  outline: none;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.enquiry-field input:hover,
+.enquiry-field select:hover,
+.enquiry-field textarea:hover {
+  border-color: #a9d99f;
+  background: #ffffff;
+}
+
+.enquiry-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 34px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.enquiry-select-arrow {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4eb824;
+  display: inline-flex;
+  pointer-events: none;
+}
+
+.enquiry-select-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Two-Line Machine Model Select Row (Matches Contact Form) */
+.enquiry-field--model-select {
+  border: 1.5px solid #dce6db;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 10px 38px 10px 48px;
+  min-height: 54px;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.enquiry-field--model-select:focus-within {
+  border-color: #46be20;
+  box-shadow: 0 0 0 3px rgba(70, 190, 32, 0.14);
+}
+
+.enquiry-field--model-select .enquiry-field-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.enquiry-model-label-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  pointer-events: none;
+}
+
+.enquiry-model-heading {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0b2c5c;
+  line-height: 1.25;
+}
+
+.enquiry-model-hint {
+  font-size: 11.8px;
+  color: #677b8d;
+  line-height: 1.25;
+}
+
+.enquiry-field--model-select select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.enquiry-field textarea {
+  resize: vertical;
+  min-height: 98px;
+  padding-top: 13px;
+}
+
+.enquiry-field input::placeholder,
+.enquiry-field textarea::placeholder {
+  color: #5b6e80;
+  font-weight: 500;
+}
+
+.enquiry-field input:focus,
+.enquiry-field select:focus,
+.enquiry-field textarea:focus {
+  border-color: #46be20;
+  box-shadow: 0 0 0 3px rgba(70, 190, 32, 0.14);
+}
+
+.enquiry-field:focus-within .enquiry-field-icon {
+  background: #46be20;
+  color: #ffffff;
+}
+
+.enquiry-actions {
+  margin-top: 18px;
+}
+
+.enquiry-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 28px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4ec622 0%, #247d0f 100%);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 14.5px;
+  font-weight: 700;
+  box-shadow: 0 12px 24px -8px rgba(36, 125, 15, 0.45);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.enquiry-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px -8px rgba(36, 125, 15, 0.55);
+}
+
+.enquiry-submit-btn svg {
+  width: 17px;
+  height: 17px;
+  transition: transform 0.22s ease;
+}
+
+.enquiry-submit-btn:hover svg {
+  transform: translateX(3px);
+}
+
+.enquiry-status {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.enquiry-status.is-success {
+  background: #edf9e9;
+  border: 1px solid #8fd878;
+  color: #1c650e;
+}
+
+.enquiry-status.is-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .enquiry-modal {
+    padding: 14px;
+  }
+
+  .enquiry-modal-dialog {
+    padding: 6px;
+  }
+
+  .enquiry-bracket {
+    width: 100px;
+    height: 100px;
+  }
+
+  .enquiry-card {
+    padding: 24px 20px;
+  }
+
+  .enquiry-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-whatsapp-btn {
+    right: 16px;
+    bottom: 16px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .floating-whatsapp-btn svg {
+    width: 24px;
+    height: 24px;
   }
 }

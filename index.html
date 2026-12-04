@@ -20,26 +20,13 @@
     <!-- 1. Top Dark-Green Contact & Social Bar -->
     <div class="top-bar">
       <div class="top-bar-inner">
-        <!-- Address -->
-        <div class="top-bar-item top-bar-address">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path
-              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
-          </svg>
-          <span>118/B, GIDC Estate, Opp. Jayant Oil Mill, Makarpura, Vadodara - 390010, Gujarat, India</span>
-        </div>
-
-        <!-- Phone Numbers -->
+        <!-- Phone Number -->
         <div class="top-bar-item top-bar-phones">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
               d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
           </svg>
           <a href="tel:+919033535390">+91 90335 35390</a>
-          <span class="top-bar-sep">|</span>
-          <a href="tel:+919825217782">+91 98252 17782</a>
-          <span class="top-bar-sep">|</span>
-          <a href="tel:+919033342224">+91 90333 42224</a>
         </div>
 
         <!-- Email & Social Icons -->
@@ -127,10 +114,11 @@
                 <a href="#home" class="nav-link is-active" data-nav="home">Home</a>
               </li>
               <li class="nav-item">
-                <a href="#about" class="nav-link" data-nav="about">About Us</a>
+                <a href="pages/about.html" class="nav-link" data-nav="about">About Us</a>
               </li>
               <li class="nav-item has-dropdown" id="productsDropdown">
-                <a href="#products" class="nav-link" aria-haspopup="true" aria-expanded="false" id="productsToggle">
+                <a href="pages/products.html" class="nav-link" aria-haspopup="true" aria-expanded="false"
+                  id="productsToggle">
                   <span>Products</span>
                   <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -146,13 +134,13 @@
                 </ul>
               </li>
               <li class="nav-item">
-                <a href="#applications" class="nav-link" data-nav="applications">Applications</a>
+                <a href="pages/application.html" class="nav-link" data-nav="applications">Applications</a>
               </li>
               <li class="nav-item">
-                <a href="#gallery" class="nav-link" data-nav="gallery">Gallery</a>
+                <a href="pages/gallery.html" class="nav-link" data-nav="gallery">Gallery</a>
               </li>
               <li class="nav-item">
-                <a href="#contact" class="nav-link" data-nav="contact">Contact Us</a>
+                <a href="pages/contact.html" class="nav-link" data-nav="contact">Contact Us</a>
               </li>
             </ul>
           </nav>
@@ -185,7 +173,7 @@
       <div class="mobile-drawer" id="mobileDrawer">
         <ul class="mobile-nav-list">
           <li><a href="#home" class="mobile-nav-link is-active">Home</a></li>
-          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="pages/about.html" class="mobile-nav-link">About Us</a></li>
           <li>
             <button type="button" class="mobile-nav-link" id="mobileProductsBtn" aria-expanded="false">
               <span>Products</span>
@@ -202,9 +190,9 @@
               <a href="#products-optional">Optional Attachments</a>
             </div>
           </li>
-          <li><a href="#applications" class="mobile-nav-link">Applications</a></li>
-          <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
-          <li><a href="#contact" class="mobile-nav-link">Contact Us</a></li>
+          <li><a href="pages/application.html" class="mobile-nav-link">Applications</a></li>
+          <li><a href="pages/gallery.html" class="mobile-nav-link">Gallery</a></li>
+          <li><a href="pages/contact.html" class="mobile-nav-link">Contact Us</a></li>
         </ul>
 
         <div class="mobile-drawer-footer">
@@ -406,7 +394,7 @@
         </div>
       </div>
 
-      <!-- Compact Stage Indicator & Pause/Play Controls (Bottom-Right Corner) -->
+      <!-- Compact Stage Indicator (Bottom-Right Corner) -->
       <div class="hero-stage-bar-wrap">
         <div class="hero-stage-bar">
           <div class="hero-stage-pill" aria-live="polite">
@@ -414,17 +402,6 @@
             <span class="hero-stage-step" id="heroStageStep">Stage 1/4</span>
             <span class="hero-stage-name" id="heroStageName">Fresh Biodegradable Carry Bag</span>
           </div>
-
-          <button type="button" class="hero-play-toggle" id="heroPlayToggle" aria-label="Pause stage animation"
-            aria-pressed="false" title="Pause / Play animation">
-            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <rect x="6" y="5" width="4" height="14" rx="1" />
-              <rect x="14" y="5" width="4" height="14" rx="1" />
-            </svg>
-            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <polygon points="7 4 20 12 7 20 7 4" />
-            </svg>
-          </button>
         </div>
       </div>
     </section>
@@ -562,7 +539,7 @@
             </div>
           </div>
 
-          <a href="#contact" class="about-cta-btn">
+          <a href="pages/about.html" class="about-cta-btn">
             <span>Discover More About Us</span>
             <span class="about-cta-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
@@ -642,7 +619,7 @@
             </svg>
 
             <div class="product-image-wrap">
-              <img src="assect/about-machine.png" alt="Bioyug AE-2035 Bio-Degradable Carry Bag Blown Film Plant"
+              <img src="assect/prodcuts/p2.png" alt="Bioyug AE-2035 Bio-Degradable Carry Bag Blown Film Plant"
                 class="product-image" loading="lazy" />
             </div>
 
@@ -716,7 +693,7 @@
             </svg>
 
             <div class="product-image-wrap">
-              <img src="assect/about-machine.png" alt="Bioyug AE-2040 Bio-Degradable Carry Bag Blown Film Plant"
+              <img src="assect/prodcuts/p1.png" alt="Bioyug AE-2040 Bio-Degradable Carry Bag Making Machine"
                 class="product-image" loading="lazy" />
             </div>
 
@@ -2235,11 +2212,11 @@
           <span class="footer-accent-line" aria-hidden="true"></span>
           <ul class="footer-links">
             <li><a href="#home"><span class="footer-chevron">&gt;</span> Home</a></li>
-            <li><a href="#about"><span class="footer-chevron">&gt;</span> About Us</a></li>
-            <li><a href="#products"><span class="footer-chevron">&gt;</span> Products</a></li>
-            <li><a href="#applications"><span class="footer-chevron">&gt;</span> Applications</a></li>
-            <li><a href="#gallery"><span class="footer-chevron">&gt;</span> Gallery</a></li>
-            <li><a href="#get-quote"><span class="footer-chevron">&gt;</span> Contact Us</a></li>
+            <li><a href="pages/about.html"><span class="footer-chevron">&gt;</span> About Us</a></li>
+            <li><a href="pages/products.html"><span class="footer-chevron">&gt;</span> Products</a></li>
+            <li><a href="pages/application.html"><span class="footer-chevron">&gt;</span> Applications</a></li>
+            <li><a href="pages/gallery.html"><span class="footer-chevron">&gt;</span> Gallery</a></li>
+            <li><a href="pages/contact.html"><span class="footer-chevron">&gt;</span> Contact Us</a></li>
           </ul>
         </div>
 
@@ -2270,7 +2247,7 @@
               </span>
               <div class="footer-contact-body">
                 <strong>Our Address</strong>
-                <p>118/B, GIDC Estate, Opp. Jayant Oil Mill, Makarpura, Vadodara - 390010, Gujarat.</p>
+                <p>B-11, Madhav Park Society, Jambua, NH-08, Near GEB Sub station, Vadodara. 390014.</p>
               </div>
             </div>
 
@@ -2286,7 +2263,7 @@
                   <a href="tel:+919033535390">+91 90335 35390</a>
                   <span class="footer-phone-sep">|</span>
                   <a href="tel:+919825217782">+91 98252 17782</a><br />
-                  <a href="tel:+919033342224">+91 90333 42224</a>
+                  <a href="tel:+919725116009">+91 97251 16009</a>
                 </p>
               </div>
             </div>

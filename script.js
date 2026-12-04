@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollSectionReveals();
   initApplicationsShowcase();
   initTestimonialsSlider();
+  initEnquiryPopup();
 });
 
 /* ==========================================================================
@@ -29,12 +30,6 @@ function initHeaderNavigation() {
   handleScroll();
 
   if (productsDropdown && productsToggle) {
-    productsToggle.addEventListener('click', (event) => {
-      event.preventDefault();
-      const isOpen = productsDropdown.classList.toggle('is-open');
-      productsToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
     document.addEventListener('click', (event) => {
       if (!productsDropdown.contains(event.target)) {
         productsDropdown.classList.remove('is-open');
@@ -96,7 +91,6 @@ function initHeroSustainabilityJourney() {
   const thumbs = Array.from(document.querySelectorAll('.orbital-thumb'));
   const stageStepEl = document.getElementById('heroStageStep');
   const stageNameEl = document.getElementById('heroStageName');
-  const playToggleBtn = document.getElementById('heroPlayToggle');
   const textStageEl = document.getElementById('heroTextStage');
   const eyebrowEl = document.getElementById('heroEyebrow');
   const titleEl = document.getElementById('heroTitle');
@@ -218,13 +212,6 @@ function initHeroSustainabilityJourney() {
     });
   });
 
-  // Pause / Play button
-  if (playToggleBtn) {
-    playToggleBtn.addEventListener('click', () => {
-      setPausedState(!isPaused);
-    });
-  }
-
   // Keep timers clean when page visibility changes
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) {
@@ -245,13 +232,6 @@ function initHeroSustainabilityJourney() {
   function setPausedState(paused) {
     isPaused = paused;
     heroSection.classList.toggle('is-paused', isPaused);
-    if (playToggleBtn) {
-      playToggleBtn.setAttribute('aria-pressed', String(isPaused));
-      playToggleBtn.setAttribute(
-        'aria-label',
-        isPaused ? 'Play stage animation' : 'Pause stage animation'
-      );
-    }
     if (isPaused) {
       stopAutoplay();
     } else {
@@ -528,6 +508,7 @@ function initProductSpecsModal() {
   const detailButtons = document.querySelectorAll('.product-btn[data-model]');
 
   if (!modal || !titleEl || !rowsEl || detailButtons.length === 0) return;
+  let currentModelName = '';
 
   const MACHINE_SPECS = {
     'AE-2035': [
@@ -594,6 +575,8 @@ function initProductSpecsModal() {
       rowsEl.appendChild(tr);
     });
 
+    if (quoteLink) quoteLink.dataset.preselectModel = modelName;
+    currentModelName = modelName;
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
     if (closeBtn) closeBtn.focus();
@@ -616,7 +599,16 @@ function initProductSpecsModal() {
 
   if (closeBtn) closeBtn.addEventListener('click', closeModal);
   if (backdrop) backdrop.addEventListener('click', closeModal);
-  if (quoteLink) quoteLink.addEventListener('click', closeModal);
+  if (quoteLink) {
+    quoteLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      const selectedModel = quoteLink.dataset.preselectModel || currentModelName;
+      closeModal();
+      if (typeof window.openBioyugEnquiry === 'function') {
+        window.openBioyugEnquiry({ machine: selectedModel });
+      }
+    });
+  }
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && !modal.hidden) {
@@ -1146,4 +1138,298 @@ function observeSectionReveal(sectionId, readyClass, settleDelayMs) {
 function initScrollSectionReveals() {
   observeSectionReveal('products', 'products-scroll-ready', 1100);
   observeSectionReveal('why-choose', 'why-scroll-ready', 1250);
+}
+
+/* ==========================================================================
+   7. Global Quick Enquiry Popup Modal & Floating Enquire Trigger
+   ========================================================================== */
+function initEnquiryPopup() {
+  const modalWrapper = document.createElement('div');
+  modalWrapper.innerHTML = `
+    <a href="https://wa.me/919033535390" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" id="floatingWhatsappBtn" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.02c-.24.68-1.42 1.3-1.97 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.5.22.57.35.07.12.07.72-.17 1.4z" />
+      </svg>
+    </a>
+
+    <div class="enquiry-modal" id="enquiryModal" role="dialog" aria-modal="true" aria-labelledby="enquiryModalTitle" hidden>
+      <div class="enquiry-modal-backdrop" id="enquiryModalBackdrop"></div>
+      <div class="enquiry-modal-dialog">
+        <span class="enquiry-bracket enquiry-bracket--tr" aria-hidden="true"></span>
+        <span class="enquiry-bracket enquiry-bracket--bl" aria-hidden="true"></span>
+
+        <div class="enquiry-card">
+          <button type="button" class="enquiry-close" id="enquiryModalClose" aria-label="Close enquiry popup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+
+          <div class="enquiry-head">
+            <span class="enquiry-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </span>
+            <div>
+              <h2 class="enquiry-title" id="enquiryModalTitle">Product / Project Enquiry</h2>
+              <p class="enquiry-sub">
+                Share your requirement and our team will get back to you with the right solution.
+              </p>
+            </div>
+          </div>
+
+          <form id="enquiryPopupForm" novalidate>
+            <div class="enquiry-form-grid">
+              <!-- Your Name * -->
+              <div class="enquiry-field">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+                  </svg>
+                </span>
+                <input type="text" id="eqName" name="name" placeholder="Your Name *" required aria-label="Your Name" />
+              </div>
+
+              <!-- Company Name * -->
+              <div class="enquiry-field">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M4 21h16v-9h-3V7h-4V3H5v18H4zm3-2v-2h2v2H7zm0-4v-2h2v2H7zm0-4V9h2v2H7zm0-4V5h2v2H7zm4 12v-2h2v2h-2zm0-4v-2h2v2h-2zm0-4V9h2v2h-2zm4 8v-2h2v2h-2zm0-4v-2h2v2h-2z" />
+                  </svg>
+                </span>
+                <input type="text" id="eqCompany" name="company" placeholder="Company Name *" required aria-label="Company Name" />
+              </div>
+
+              <!-- Business Email * -->
+              <div class="enquiry-field">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </span>
+                <input type="email" id="eqEmail" name="email" placeholder="Business Email *" required aria-label="Business Email" />
+              </div>
+
+              <!-- Mobile Number * -->
+              <div class="enquiry-field">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                  </svg>
+                </span>
+                <input type="tel" id="eqPhone" name="phone" placeholder="Mobile Number *" required aria-label="Mobile Number" />
+              </div>
+
+              <!-- Industry / Application * -->
+              <div class="enquiry-field enquiry-field--select">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2 22V9l6 4V9l6 4V4h8v18H2zm14-14v2h2V8h-2zm0 4v2h2v-2h-2zm0 4v2h2v-2h-2z" />
+                  </svg>
+                </span>
+                <select id="eqApplication" name="application" aria-label="Industry / Application" required>
+                  <option value="">Industry / Application *</option>
+                  <option value="Biodegradable Carry Bags">Biodegradable Carry Bags</option>
+                  <option value="Compostable Grocery & Retail Rolls">Compostable Grocery &amp; Retail Rolls</option>
+                  <option value="Garbage & Waste Collection Bags">Garbage &amp; Waste Collection Bags</option>
+                  <option value="Garment & E-Commerce Packaging">Garment &amp; E-Commerce Packaging</option>
+                </select>
+                <span class="enquiry-select-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </div>
+
+              <!-- Location (City) * -->
+              <div class="enquiry-field">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                  </svg>
+                </span>
+                <input type="text" id="eqCity" name="city" placeholder="Location (City) *" required aria-label="Location City" />
+              </div>
+
+              <!-- Machine Model Required * (Two-Line Select matching Contact Form) -->
+              <div class="enquiry-field enquiry-field--full enquiry-field--model-select">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87a.48.48 0 0 0 .12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.26.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58ZM12 15.6A3.6 3.6 0 1 1 15.6 12 3.6 3.6 0 0 1 12 15.6Z" />
+                  </svg>
+                </span>
+                <div class="enquiry-model-label-stack">
+                  <span class="enquiry-model-heading" id="eqModelHeading">Machine Model Required *</span>
+                  <span class="enquiry-model-hint" id="eqModelHint">e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder</span>
+                </div>
+                <select id="eqMachine" name="machine" aria-label="Machine Model Required" required>
+                  <option value="">Machine Model Required *</option>
+                  <option value="AE-2035 (35mm Screw Blown Film Plant)">AE-2035 (35mm Screw Blown Film Plant)</option>
+                  <option value="AE-2040 (40mm Screw Blown Film Plant)">AE-2040 (40mm Screw Blown Film Plant)</option>
+                  <option value="AE-2045 (45mm Screw Blown Film Plant)">AE-2045 (45mm Screw Blown Film Plant)</option>
+                  <option value="Rotating Die / Bio Die Head / Double Winder">Optional Attachments (Rotating Die / Bio Die / Double Winder)</option>
+                </select>
+                <span class="enquiry-select-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </div>
+
+              <!-- Your Requirement / Project Details * -->
+              <div class="enquiry-field enquiry-field--full enquiry-field--textarea">
+                <span class="enquiry-field-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <textarea id="eqMessage" name="message" rows="4" placeholder="Your Requirement / Project Details *" required aria-label="Your Requirement or Project Details"></textarea>
+              </div>
+            </div>
+
+            <div class="enquiry-actions">
+              <button type="submit" class="enquiry-submit-btn">
+                <span>Submit Enquiry</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="13 6 19 12 13 18" />
+                </svg>
+              </button>
+            </div>
+
+            <p class="enquiry-status" id="enquiryPopupStatus" hidden role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  `;
+
+  while (modalWrapper.firstElementChild) {
+    document.body.appendChild(modalWrapper.firstElementChild);
+  }
+
+  const modal = document.getElementById('enquiryModal');
+  const backdrop = document.getElementById('enquiryModalBackdrop');
+  const closeBtn = document.getElementById('enquiryModalClose');
+  const form = document.getElementById('enquiryPopupForm');
+  const statusEl = document.getElementById('enquiryPopupStatus');
+  const machineSelect = document.getElementById('eqMachine');
+  const modelHintEl = document.getElementById('eqModelHint');
+  const appSelect = document.getElementById('eqApplication');
+  const nameInput = document.getElementById('eqName');
+
+  if (!modal || !form) return;
+
+  const syncModelHint = () => {
+    if (!modelHintEl || !machineSelect) return;
+    modelHintEl.textContent = machineSelect.value
+      ? machineSelect.value
+      : 'e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder';
+  };
+
+  if (machineSelect) {
+    machineSelect.addEventListener('change', syncModelHint);
+  }
+
+  const openModal = (opts = {}) => {
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileToggle = document.getElementById('mobileMenuToggle');
+    if (mobileDrawer && mobileDrawer.classList.contains('is-open')) {
+      mobileDrawer.classList.remove('is-open');
+      if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'false');
+    }
+    if (statusEl) statusEl.hidden = true;
+
+    if (opts.machine && machineSelect) {
+      const match = Array.from(machineSelect.options).find(
+        (o) => o.value && (o.value === opts.machine || o.value.includes(opts.machine) || opts.machine.includes(o.value))
+      );
+      if (match) {
+        machineSelect.value = match.value;
+        syncModelHint();
+      }
+    }
+    if (opts.application && appSelect) {
+      const appMatch = Array.from(appSelect.options).find(
+        (o) => o.value && o.value.toLowerCase().includes(opts.application.toLowerCase())
+      );
+      if (appMatch) appSelect.value = appMatch.value;
+    }
+
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (nameInput) nameInput.focus();
+  };
+
+  const closeModal = () => {
+    modal.hidden = true;
+    document.body.style.overflow = '';
+  };
+
+  window.openBioyugEnquiry = openModal;
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (backdrop) backdrop.addEventListener('click', closeModal);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+
+  // Trigger popup from Get a Quote buttons across Header, Hero & CTA Banner
+  document.querySelectorAll('.btn-quote, .cta-btn--primary, .hero-cta').forEach((trigger) => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal();
+    });
+  });
+
+  // Trigger popup with pre-filled application when clicking Application cards
+  document.querySelectorAll('.our-app-card').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      e.preventDefault();
+      const titleText = (card.querySelector('.our-app-title')?.textContent || '').trim();
+      let mappedApp = 'Biodegradable Carry Bags';
+      if (/garbage/i.test(titleText)) mappedApp = 'Garbage & Waste Collection Bags';
+      else if (/courier/i.test(titleText)) mappedApp = 'Garment & E-Commerce Packaging';
+      else if (/milk|water|shrink|stretch|liner|mulch|shade|nursery|food/i.test(titleText)) mappedApp = 'Compostable Grocery & Retail Rolls';
+      openModal({ application: mappedApp });
+    });
+  });
+
+  // Trigger popup with pre-selected Optional Attachments when clicking attachment cards
+  document.querySelectorAll('.prod-attach-card').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal({ machine: 'Rotating Die' });
+    });
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nameVal = (document.getElementById('eqName')?.value || '').trim();
+    const companyVal = (document.getElementById('eqCompany')?.value || '').trim();
+    const emailVal = (document.getElementById('eqEmail')?.value || '').trim();
+    const phoneVal = (document.getElementById('eqPhone')?.value || '').trim();
+    const appVal = appSelect ? appSelect.value : '';
+    const cityVal = (document.getElementById('eqCity')?.value || '').trim();
+    const machineVal = machineSelect ? machineSelect.value : '';
+    const msgVal = (document.getElementById('eqMessage')?.value || '').trim();
+
+    if (!nameVal || !companyVal || !emailVal || !phoneVal || !appVal || !cityVal || !machineVal || !msgVal) {
+      statusEl.hidden = false;
+      statusEl.className = 'enquiry-status is-error';
+      statusEl.textContent = 'Please fill in all required (*) fields before submitting your enquiry.';
+      return;
+    }
+
+    statusEl.hidden = false;
+    statusEl.className = 'enquiry-status is-success';
+    statusEl.textContent = `Thank you, ${nameVal}! Your enquiry for ${machineVal} has been received. Our Vadodara engineering team will contact you shortly.`;
+    form.reset();
+    syncModelHint();
+  });
 }
