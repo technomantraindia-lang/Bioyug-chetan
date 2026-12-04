@@ -1,0 +1,3505 @@
+{
+  "version": 2,
+  "workspace": "bioyug",
+  "builtAt": "2026-12-04T08:45:29.307Z",
+  "reason": "files renamed",
+  "policy": {
+    "localOnly": true,
+    "sendFullIndexToAi": false,
+    "candidateLimit": 5,
+    "incremental": true
+  },
+  "stats": {
+    "reused": 13,
+    "rescanned": 3,
+    "skipped": 0
+  },
+  "files": [
+    {
+      "path": ".clinerules/07-technomantra-eco-execution.md",
+      "size": 1982,
+      "mtimeMs": 1796373157103.018,
+      "hash": "9ef5a742dc131dde34557377d2eec85fae45e74f57418c29e9d44c09dfdacf37",
+      "locators": []
+    },
+    {
+      "path": ".clinerules/10-technomantra-project-memory.md",
+      "size": 1254,
+      "mtimeMs": 1796373924777.048,
+      "hash": "25dda6588bb4906b4827f7abb752134f4c1594f806e7cf7671dc834111bd8102",
+      "locators": []
+    },
+    {
+      "path": ".clinerules/11-technomantra-code-knowledge.md",
+      "size": 2981,
+      "mtimeMs": 1796373924777.048,
+      "hash": "7dcadac8226fb4a8c3aa8174802d96ea913bcc4b5c42104a75fb1e3fbd474f84",
+      "locators": []
+    },
+    {
+      "path": ".clinerules/11-technomantra-patch-index.md",
+      "size": 700,
+      "mtimeMs": 1796373924593.3984,
+      "hash": "7cb556ef3442e2a9580fa1a8be01d7b2fa28cbe58f6373fbd34d252e9b6e25fa",
+      "locators": []
+    },
+    {
+      "path": ".clinerules/12-technomantra-task-capsules.md",
+      "size": 2299,
+      "mtimeMs": 1796373566447.001,
+      "hash": "70999c8bca03adeb917ae6ce8f8556ffc7da6402dff9a5ed143cdb7bc95d8833",
+      "locators": []
+    },
+    {
+      "path": ".clinerules/90-technomantra-selected-agent.md",
+      "size": 411,
+      "mtimeMs": 1796373136846.5193,
+      "hash": "7fccc4e80676a9bbb675bc04ec498cef4e4a7627df0c5d2fd710504403b76aa1",
+      "locators": []
+    },
+    {
+      "path": ".vscode/settings.json",
+      "size": 42,
+      "mtimeMs": 1796373566416.8328,
+      "hash": "d7c4c5969a13be89c26b96373e811c72455b9bcc938c3e2ee1de236c55773289",
+      "locators": []
+    },
+    {
+      "path": "index.html",
+      "size": 127402,
+      "mtimeMs": 1796373805686.9578,
+      "hash": "9186dce4590c81ccbdba1924fd212850dbfe65f9dc3b4a951363faaa0e2550e6",
+      "locators": [
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 19
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 19
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 21
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 33
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 34
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 42
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 44
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 46
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 75
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 76
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 78
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 80
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 80
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 82
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 86
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 96
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 103
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 105
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 107
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 111
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 112
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 113
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 114
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 114
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 119
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 119
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 121
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 123
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 128
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 129
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 149
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 150
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 159
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 159
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 173
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 173
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 174
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 175
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 178
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 185
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 185
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 198
+        },
+        {
+          "kind": "id",
+          "name": "#home",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".hero-banner",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".hero-bg-layer",
+          "line": 222
+        },
+        {
+          "kind": "class",
+          "name": ".hero-bg-slide",
+          "line": 223
+        },
+        {
+          "kind": "class",
+          "name": ".hero-bg-img",
+          "line": 226
+        },
+        {
+          "kind": "class",
+          "name": ".hero-bg-overlay",
+          "line": 241
+        },
+        {
+          "kind": "class",
+          "name": ".hero-container",
+          "line": 244
+        },
+        {
+          "kind": "class",
+          "name": ".hero-content",
+          "line": 246
+        },
+        {
+          "kind": "id",
+          "name": "#heroTextStage",
+          "line": 247
+        },
+        {
+          "kind": "class",
+          "name": ".hero-text-stage",
+          "line": 247
+        },
+        {
+          "kind": "id",
+          "name": "#heroEyebrow",
+          "line": 248
+        },
+        {
+          "kind": "class",
+          "name": ".hero-eyebrow",
+          "line": 248
+        },
+        {
+          "kind": "class",
+          "name": ".hero-reveal",
+          "line": 248
+        },
+        {
+          "kind": "id",
+          "name": "#heroTitle",
+          "line": 250
+        },
+        {
+          "kind": "class",
+          "name": ".hero-title",
+          "line": 250
+        },
+        {
+          "kind": "heading",
+          "name": "Bio-Degradable Bag Machines",
+          "line": 250
+        },
+        {
+          "kind": "id",
+          "name": "#heroSubtitle",
+          "line": 252
+        },
+        {
+          "kind": "class",
+          "name": ".hero-subtitle",
+          "line": 252
+        },
+        {
+          "kind": "id",
+          "name": "#heroDescription",
+          "line": 255
+        },
+        {
+          "kind": "class",
+          "name": ".hero-description",
+          "line": 255
+        },
+        {
+          "kind": "class",
+          "name": ".hero-accent-bar",
+          "line": 261
+        },
+        {
+          "kind": "class",
+          "name": ".hero-features",
+          "line": 263
+        },
+        {
+          "kind": "class",
+          "name": ".hero-feature-item",
+          "line": 264
+        },
+        {
+          "kind": "class",
+          "name": ".hero-feature-icon",
+          "line": 265
+        },
+        {
+          "kind": "class",
+          "name": ".hero-feature-label",
+          "line": 272
+        },
+        {
+          "kind": "class",
+          "name": ".hero-cta-group",
+          "line": 315
+        },
+        {
+          "kind": "class",
+          "name": ".hero-cta-btn",
+          "line": 316
+        },
+        {
+          "kind": "class",
+          "name": ".hero-cta-arrow",
+          "line": 318
+        },
+        {
+          "kind": "class",
+          "name": ".hero-secondary-btn",
+          "line": 326
+        },
+        {
+          "kind": "class",
+          "name": ".hero-orbital-col",
+          "line": 338
+        },
+        {
+          "kind": "id",
+          "name": "#orbitalStage",
+          "line": 339
+        },
+        {
+          "kind": "class",
+          "name": ".orbital-stage",
+          "line": 339
+        },
+        {
+          "kind": "class",
+          "name": ".orbital-svg",
+          "line": 340
+        },
+        {
+          "kind": "id",
+          "name": "#orbitalLineGrad",
+          "line": 342
+        },
+        {
+          "kind": "id",
+          "name": "#nodeGlow",
+          "line": 348
+        }
+      ]
+    },
+    {
+      "path": "pages/about.html",
+      "size": 103772,
+      "mtimeMs": 1796372925698.3596,
+      "hash": "852ef88701ef70ec72173633f45991edbee40b88c449fe022accc6c15866982e",
+      "locators": [
+        {
+          "kind": "class",
+          "name": ".about-page",
+          "line": 16
+        },
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 32
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 33
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 41
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 43
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 44
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 71
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 72
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 73
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 74
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 74
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 76
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 80
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 89
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 95
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 96
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 98
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 101
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 102
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 103
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 104
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 107
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 110
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 110
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 112
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 114
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 120
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 121
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 145
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 146
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 155
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 155
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 169
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 169
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 170
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 171
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 174
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 181
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 181
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 194
+        },
+        {
+          "kind": "class",
+          "name": ".contact-hero-banner",
+          "line": 212
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-bg",
+          "line": 213
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-img",
+          "line": 214
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-container",
+          "line": 217
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-content",
+          "line": 218
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb-sep",
+          "line": 221
+        },
+        {
+          "kind": "id",
+          "name": "#aboutBannerTitle",
+          "line": 225
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title",
+          "line": 225
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-navy",
+          "line": 226
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-green",
+          "line": 227
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-subtitle",
+          "line": 230
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-visual",
+          "line": 237
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-machine",
+          "line": 239
+        },
+        {
+          "kind": "id",
+          "name": "#whoWeAre",
+          "line": 247
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-band",
+          "line": 247
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-decor",
+          "line": 249
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-leaves",
+          "line": 250
+        },
+        {
+          "kind": "id",
+          "name": "#ovLeafA",
+          "line": 252
+        },
+        {
+          "kind": "id",
+          "name": "#ovLeafB",
+          "line": 256
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-bottom-wave",
+          "line": 273
+        },
+        {
+          "kind": "id",
+          "name": "#ovWaveGreen",
+          "line": 275
+        },
+        {
+          "kind": "id",
+          "name": "#ovWaveNavy",
+          "line": 281
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-inner",
+          "line": 294
+        },
+        {
+          "kind": "class",
+          "name": ".about-overview-grid",
+          "line": 295
+        },
+        {
+          "kind": "class",
+          "name": ".about-portal-col",
+          "line": 297
+        },
+        {
+          "kind": "class",
+          "name": ".about-portal-scene",
+          "line": 298
+        },
+        {
+          "kind": "class",
+          "name": ".about-portal-bg",
+          "line": 299
+        },
+        {
+          "kind": "class",
+          "name": ".about-portal-machine-wrap",
+          "line": 300
+        },
+        {
+          "kind": "class",
+          "name": ".about-portal-machine",
+          "line": 303
+        },
+        {
+          "kind": "class",
+          "name": ".about-story-col",
+          "line": 309
+        },
+        {
+          "kind": "class",
+          "name": ".about-who-eyebrow",
+          "line": 310
+        },
+        {
+          "kind": "class",
+          "name": ".about-who-line",
+          "line": 311
+        },
+        {
+          "kind": "class",
+          "name": ".about-who-line--right",
+          "line": 313
+        }
+      ]
+    },
+    {
+      "path": "pages/application.html",
+      "size": 45651,
+      "mtimeMs": 1796360339828.234,
+      "hash": "5b502b19c82c5c60bc4c8147fdfc5a923360c6f5810d86ae21bdd49c32b5f6a8",
+      "locators": [
+        {
+          "kind": "class",
+          "name": ".contact-page",
+          "line": 16
+        },
+        {
+          "kind": "class",
+          "name": ".applications-page",
+          "line": 16
+        },
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 32
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 33
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 41
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 43
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 44
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 71
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 72
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 73
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 74
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 74
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 76
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 80
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 89
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 95
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 96
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 98
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 101
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 102
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 103
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 104
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 109
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 109
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 111
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 113
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 118
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 119
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 127
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 139
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 140
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 149
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 149
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 162
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 162
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 163
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 164
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 167
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 174
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 174
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 187
+        },
+        {
+          "kind": "class",
+          "name": ".contact-hero-banner",
+          "line": 205
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-bg",
+          "line": 206
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-img",
+          "line": 207
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-container",
+          "line": 210
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-content",
+          "line": 211
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb",
+          "line": 212
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb-sep",
+          "line": 214
+        },
+        {
+          "kind": "id",
+          "name": "#appBannerTitle",
+          "line": 218
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title",
+          "line": 218
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-navy",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-green",
+          "line": 220
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-subtitle",
+          "line": 223
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-visual",
+          "line": 229
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-machine",
+          "line": 231
+        },
+        {
+          "kind": "id",
+          "name": "#applications",
+          "line": 239
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-section",
+          "line": 239
+        },
+        {
+          "kind": "class",
+          "name": ".contact-container",
+          "line": 240
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-header",
+          "line": 241
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-heading-row",
+          "line": 242
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-line",
+          "line": 243
+        },
+        {
+          "kind": "id",
+          "name": "#ourAppsTitle",
+          "line": 244
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-title",
+          "line": 244
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__blue",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__green",
+          "line": 246
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-subtitle",
+          "line": 251
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-grid",
+          "line": 256
+        },
+        {
+          "kind": "class",
+          "name": ".our-app-card",
+          "line": 258
+        },
+        {
+          "kind": "class",
+          "name": ".our-app-thumb",
+          "line": 259
+        },
+        {
+          "kind": "class",
+          "name": ".our-app-footer",
+          "line": 262
+        },
+        {
+          "kind": "class",
+          "name": ".our-app-icon",
+          "line": 263
+        },
+        {
+          "kind": "class",
+          "name": ".our-app-title",
+          "line": 270
+        },
+        {
+          "kind": "id",
+          "name": "#get-quote",
+          "line": 481
+        },
+        {
+          "kind": "class",
+          "name": ".cta-banner-section",
+          "line": 481
+        }
+      ]
+    },
+    {
+      "path": "pages/contact.html",
+      "size": 56329,
+      "mtimeMs": 1796360340191.8264,
+      "hash": "da7fc6049f11f694b0b5b92cf38adb8719125630d01ab5fea1b8f094ec9c7bf7",
+      "locators": [
+        {
+          "kind": "class",
+          "name": ".contact-page",
+          "line": 16
+        },
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 25
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 25
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 34
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 35
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 43
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 45
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 47
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 76
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 77
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 79
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 81
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 81
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 83
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 87
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 97
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 104
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 106
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 108
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 112
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 113
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 114
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 115
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 120
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 120
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 122
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 124
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 129
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 130
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 144
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 150
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 151
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 160
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 160
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 174
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 174
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 175
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 176
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 179
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 186
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 186
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 199
+        },
+        {
+          "kind": "class",
+          "name": ".contact-hero-banner",
+          "line": 217
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-bg",
+          "line": 218
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-img",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-container",
+          "line": 222
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-content",
+          "line": 223
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb",
+          "line": 224
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb-sep",
+          "line": 226
+        },
+        {
+          "kind": "id",
+          "name": "#contactBannerTitle",
+          "line": 230
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title",
+          "line": 230
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-navy",
+          "line": 231
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-green",
+          "line": 232
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-subtitle",
+          "line": 235
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-visual",
+          "line": 240
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-machine",
+          "line": 242
+        },
+        {
+          "kind": "id",
+          "name": "#inquirySection",
+          "line": 250
+        },
+        {
+          "kind": "class",
+          "name": ".contact-main-section",
+          "line": 250
+        },
+        {
+          "kind": "class",
+          "name": ".contact-main-decor",
+          "line": 252
+        },
+        {
+          "kind": "class",
+          "name": ".contact-dot-grid",
+          "line": 253
+        },
+        {
+          "kind": "class",
+          "name": ".contact-section-halo",
+          "line": 254
+        },
+        {
+          "kind": "class",
+          "name": ".contact-factory-fade",
+          "line": 255
+        },
+        {
+          "kind": "class",
+          "name": ".contact-factory-fade-img",
+          "line": 256
+        },
+        {
+          "kind": "class",
+          "name": ".contact-container",
+          "line": 260
+        },
+        {
+          "kind": "class",
+          "name": ".contact-layout",
+          "line": 261
+        },
+        {
+          "kind": "class",
+          "name": ".contact-left-col",
+          "line": 263
+        },
+        {
+          "kind": "class",
+          "name": ".contact-eyebrow-bar",
+          "line": 264
+        },
+        {
+          "kind": "class",
+          "name": ".contact-eyebrow-dash",
+          "line": 265
+        },
+        {
+          "kind": "id",
+          "name": "#inquirySectionTitle",
+          "line": 269
+        },
+        {
+          "kind": "class",
+          "name": ".contact-left-title",
+          "line": 269
+        },
+        {
+          "kind": "class",
+          "name": ".contact-left-green",
+          "line": 271
+        },
+        {
+          "kind": "class",
+          "name": ".contact-left-subtitle",
+          "line": 274
+        },
+        {
+          "kind": "class",
+          "name": ".contact-channels",
+          "line": 279
+        },
+        {
+          "kind": "class",
+          "name": ".contact-channel-card",
+          "line": 281
+        },
+        {
+          "kind": "class",
+          "name": ".contact-channel-icon",
+          "line": 282
+        },
+        {
+          "kind": "class",
+          "name": ".contact-channel-body",
+          "line": 288
+        }
+      ]
+    },
+    {
+      "path": "pages/gallery.html",
+      "size": 51316,
+      "mtimeMs": 1796360340804.8337,
+      "hash": "c554714dfdbb2ee023c5795753485e1fd931190b5be7ca6b78adaeae8b9b019b",
+      "locators": [
+        {
+          "kind": "class",
+          "name": ".contact-page",
+          "line": 16
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-page",
+          "line": 16
+        },
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 32
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 33
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 41
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 43
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 44
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 71
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 72
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 73
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 75
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 75
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 77
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 81
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 91
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 97
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 98
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 100
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 103
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 104
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 105
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 106
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 111
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 111
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 113
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 115
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 120
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 121
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 132
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 140
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 141
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 150
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 150
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 163
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 163
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 164
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 165
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 168
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 175
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 175
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 188
+        },
+        {
+          "kind": "class",
+          "name": ".contact-hero-banner",
+          "line": 206
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-bg",
+          "line": 207
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-img",
+          "line": 208
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-container",
+          "line": 211
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-content",
+          "line": 212
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb",
+          "line": 213
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb-sep",
+          "line": 215
+        },
+        {
+          "kind": "id",
+          "name": "#galleryBannerTitle",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title",
+          "line": 219
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-navy",
+          "line": 220
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-green",
+          "line": 221
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-subtitle",
+          "line": 224
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-visual",
+          "line": 230
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-machine",
+          "line": 232
+        },
+        {
+          "kind": "id",
+          "name": "#galleryShowcase",
+          "line": 240
+        },
+        {
+          "kind": "class",
+          "name": ".our-gallery-section",
+          "line": 240
+        },
+        {
+          "kind": "class",
+          "name": ".contact-container",
+          "line": 241
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-header",
+          "line": 242
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-heading-row",
+          "line": 243
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-line",
+          "line": 244
+        },
+        {
+          "kind": "id",
+          "name": "#ourGalleryTitle",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-title",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__blue",
+          "line": 246
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__green",
+          "line": 247
+        },
+        {
+          "kind": "class",
+          "name": ".our-apps-subtitle",
+          "line": 252
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-filters",
+          "line": 258
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-filter-btn",
+          "line": 259
+        },
+        {
+          "kind": "id",
+          "name": "#galleryGrid",
+          "line": 270
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-grid",
+          "line": 270
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-card",
+          "line": 272
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-card-trigger",
+          "line": 273
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-thumb",
+          "line": 277
+        },
+        {
+          "kind": "class",
+          "name": ".gallery-tag",
+          "line": 278
+        }
+      ]
+    },
+    {
+      "path": "pages/products.html",
+      "size": 58845,
+      "mtimeMs": 1796373807738.1006,
+      "hash": "dd7f0d1ff133c29d57aeb52d107c5ff2dc34848f30b53824084cd20b2971a877",
+      "locators": [
+        {
+          "kind": "class",
+          "name": ".contact-page",
+          "line": 16
+        },
+        {
+          "kind": "class",
+          "name": ".products-page",
+          "line": 16
+        },
+        {
+          "kind": "id",
+          "name": "#siteHeader",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".site-header",
+          "line": 20
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar",
+          "line": 22
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-inner",
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-item",
+          "line": 25
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-phones",
+          "line": 25
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-right",
+          "line": 34
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-email",
+          "line": 35
+        },
+        {
+          "kind": "class",
+          "name": ".top-bar-vdivider",
+          "line": 43
+        },
+        {
+          "kind": "class",
+          "name": ".social-links",
+          "line": 45
+        },
+        {
+          "kind": "class",
+          "name": ".social-btn",
+          "line": 46
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-wrapper",
+          "line": 73
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-surface",
+          "line": 74
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-waves",
+          "line": 76
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner",
+          "line": 78
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--left",
+          "line": 78
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveLight",
+          "line": 80
+        },
+        {
+          "kind": "id",
+          "name": "#hdrWaveDark",
+          "line": 84
+        },
+        {
+          "kind": "class",
+          "name": ".wave-corner--right",
+          "line": 94
+        },
+        {
+          "kind": "class",
+          "name": ".navbar-inner",
+          "line": 101
+        },
+        {
+          "kind": "class",
+          "name": ".brand-link",
+          "line": 102
+        },
+        {
+          "kind": "class",
+          "name": ".brand-logo-img",
+          "line": 104
+        },
+        {
+          "kind": "class",
+          "name": ".main-nav",
+          "line": 107
+        },
+        {
+          "kind": "class",
+          "name": ".nav-list",
+          "line": 108
+        },
+        {
+          "kind": "class",
+          "name": ".nav-item",
+          "line": 109
+        },
+        {
+          "kind": "class",
+          "name": ".nav-link",
+          "line": 110
+        },
+        {
+          "kind": "id",
+          "name": "#productsDropdown",
+          "line": 115
+        },
+        {
+          "kind": "class",
+          "name": ".has-dropdown",
+          "line": 115
+        },
+        {
+          "kind": "class",
+          "name": ".is-active",
+          "line": 116
+        },
+        {
+          "kind": "id",
+          "name": "#productsToggle",
+          "line": 117
+        },
+        {
+          "kind": "class",
+          "name": ".nav-chevron",
+          "line": 119
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-menu",
+          "line": 124
+        },
+        {
+          "kind": "class",
+          "name": ".dropdown-link",
+          "line": 125
+        },
+        {
+          "kind": "class",
+          "name": ".header-actions",
+          "line": 144
+        },
+        {
+          "kind": "class",
+          "name": ".btn-quote",
+          "line": 145
+        },
+        {
+          "kind": "id",
+          "name": "#mobileMenuToggle",
+          "line": 154
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-toggle",
+          "line": 154
+        },
+        {
+          "kind": "id",
+          "name": "#mobileDrawer",
+          "line": 167
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer",
+          "line": 167
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-list",
+          "line": 168
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-nav-link",
+          "line": 169
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsBtn",
+          "line": 172
+        },
+        {
+          "kind": "id",
+          "name": "#mobileProductsMenu",
+          "line": 180
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-submenu",
+          "line": 180
+        },
+        {
+          "kind": "class",
+          "name": ".mobile-drawer-footer",
+          "line": 193
+        },
+        {
+          "kind": "class",
+          "name": ".contact-hero-banner",
+          "line": 211
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-bg",
+          "line": 212
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-img",
+          "line": 213
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-container",
+          "line": 216
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-content",
+          "line": 217
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb",
+          "line": 218
+        },
+        {
+          "kind": "class",
+          "name": ".contact-breadcrumb-sep",
+          "line": 220
+        },
+        {
+          "kind": "id",
+          "name": "#productsBannerTitle",
+          "line": 224
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title",
+          "line": 224
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-navy",
+          "line": 225
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-title-green",
+          "line": 226
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-subtitle",
+          "line": 229
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-visual",
+          "line": 235
+        },
+        {
+          "kind": "class",
+          "name": ".contact-banner-machine",
+          "line": 237
+        },
+        {
+          "kind": "id",
+          "name": "#productCategories",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".products-category-section",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".prod-machines-band",
+          "line": 245
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-decor",
+          "line": 246
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-dots",
+          "line": 247
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-orb",
+          "line": 248
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-orb--left",
+          "line": 248
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-orb--right",
+          "line": 249
+        },
+        {
+          "kind": "class",
+          "name": ".prod-band-contours",
+          "line": 250
+        },
+        {
+          "kind": "class",
+          "name": ".contact-container",
+          "line": 256
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-header",
+          "line": 258
+        },
+        {
+          "kind": "id",
+          "name": "#machinesCatHeading",
+          "line": 259
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-heading",
+          "line": 259
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__blue",
+          "line": 260
+        },
+        {
+          "kind": "class",
+          "name": ".apps-title__green",
+          "line": 261
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-sub",
+          "line": 263
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-grid",
+          "line": 269
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-card",
+          "line": 271
+        },
+        {
+          "kind": "class",
+          "name": ".prod-cat-thumb",
+          "line": 272
+        }
+      ]
+    },
+    {
+      "path": "pages/style.css",
+      "size": 71040,
+      "mtimeMs": 1796373811167.673,
+      "hash": "fc71a237fabac96a81ae681e8d161a07521434dae1792369e536b368d26a89fd",
+      "locators": [
+        {
+          "kind": "selector",
+          "name": ".contact-page",
+          "line": 6
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-hero-banner",
+          "line": 13
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-bg",
+          "line": 23
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-bg::before",
+          "line": 30
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-img",
+          "line": 38
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-container",
+          "line": 46
+        },
+        {
+          "kind": "property-use",
+          "name": "--header-footer-max",
+          "line": 50
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-content",
+          "line": 59
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-visual",
+          "line": 66
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-visual::before",
+          "line": 78
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-visual::after",
+          "line": 93
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-machine",
+          "line": 107
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-breadcrumb",
+          "line": 118
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-breadcrumb a",
+          "line": 132
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-breadcrumb a:hover",
+          "line": 137
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-breadcrumb-sep",
+          "line": 141
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-title",
+          "line": 146
+        },
+        {
+          "kind": "property-use",
+          "name": "--font-heading",
+          "line": 148
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-title-navy",
+          "line": 155
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-title-green",
+          "line": 159
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-banner-subtitle",
+          "line": 163
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-main-section",
+          "line": 174
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-main-decor",
+          "line": 181
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-dot-grid",
+          "line": 188
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-section-halo",
+          "line": 197
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-factory-fade",
+          "line": 210
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-factory-fade-img",
+          "line": 222
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-container",
+          "line": 229
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-layout",
+          "line": 237
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-left-col",
+          "line": 245
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-eyebrow-bar",
+          "line": 250
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-eyebrow-dash",
+          "line": 262
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-left-title",
+          "line": 269
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-left-green",
+          "line": 279
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-left-subtitle",
+          "line": 283
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channels",
+          "line": 292
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-card",
+          "line": 299
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-card:hover",
+          "line": 312
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-icon",
+          "line": 318
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-icon svg",
+          "line": 331
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-body",
+          "line": 336
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-label",
+          "line": 344
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-val",
+          "line": 351
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-addr",
+          "line": 359
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-arrow",
+          "line": 365
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-arrow svg",
+          "line": 378
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-channel-card:hover .contact-channel-arrow",
+          "line": 383
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-connect-title",
+          "line": 390
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-connect-sub",
+          "line": 399
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-connect-icons",
+          "line": 405
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile",
+          "line": 411
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile:hover",
+          "line": 423
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile svg",
+          "line": 428
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile--in",
+          "line": 433
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile--ig",
+          "line": 437
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-social-tile--yt",
+          "line": 441
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-wrap",
+          "line": 446
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-bracket",
+          "line": 451
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-bracket--tr",
+          "line": 462
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-bracket--bl",
+          "line": 467
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-card",
+          "line": 472
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-head",
+          "line": 484
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-badge",
+          "line": 491
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-badge svg",
+          "line": 504
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-title",
+          "line": 509
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-enquiry-sub",
+          "line": 518
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-form-grid",
+          "line": 525
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field",
+          "line": 531
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field--full",
+          "line": 537
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field-icon",
+          "line": 541
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field--textarea .contact-field-icon",
+          "line": 558
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field-icon svg",
+          "line": 563
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field textarea",
+          "line": 570
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field textarea:hover",
+          "line": 585
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field select",
+          "line": 590
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-select-arrow",
+          "line": 598
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-select-arrow svg",
+          "line": 608
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field--model-select",
+          "line": 614
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field--model-select:focus-within",
+          "line": 623
+        },
+        {
+          "kind": "selector",
+          "name": ".contact-field--model-select .contact-field-icon",
+          "line": 628
+        }
+      ]
+    },
+    {
+      "path": "script.js",
+      "size": 54504,
+      "mtimeMs": 1796300589309.64,
+      "hash": "ebe8965295d490edcf7569cad1a841874769711372bae6bbeb54b4432b2878b0",
+      "locators": [
+        {
+          "kind": "function",
+          "name": "initHeaderNavigation",
+          "line": 14
+        },
+        {
+          "kind": "function",
+          "name": "initHeroSustainabilityJourney",
+          "line": 85
+        },
+        {
+          "kind": "function",
+          "name": "setPausedState",
+          "line": 232
+        },
+        {
+          "kind": "function",
+          "name": "startAutoplay",
+          "line": 242
+        },
+        {
+          "kind": "function",
+          "name": "stopAutoplay",
+          "line": 249
+        },
+        {
+          "kind": "function",
+          "name": "restartAutoplay",
+          "line": 256
+        },
+        {
+          "kind": "function",
+          "name": "goToStage",
+          "line": 261
+        },
+        {
+          "kind": "function",
+          "name": "syncBackgroundSlides",
+          "line": 272
+        },
+        {
+          "kind": "function",
+          "name": "syncUIState",
+          "line": 295
+        },
+        {
+          "kind": "function",
+          "name": "syncStageText",
+          "line": 308
+        },
+        {
+          "kind": "function",
+          "name": "animateThumbsAlongCurve",
+          "line": 338
+        },
+        {
+          "kind": "function",
+          "name": "applyAllTransforms",
+          "line": 421
+        },
+        {
+          "kind": "function",
+          "name": "renderGlowNodes",
+          "line": 440
+        },
+        {
+          "kind": "function",
+          "name": "preloadHeroImages",
+          "line": 471
+        },
+        {
+          "kind": "function",
+          "name": "easeInOutCubic",
+          "line": 490
+        },
+        {
+          "kind": "function",
+          "name": "lerp",
+          "line": 494
+        },
+        {
+          "kind": "function",
+          "name": "initProductSpecsModal",
+          "line": 501
+        },
+        {
+          "kind": "function",
+          "name": "initApplicationsShowcase",
+          "line": 623
+        },
+        {
+          "kind": "function",
+          "name": "getOffsetRelativeToStage",
+          "line": 661
+        },
+        {
+          "kind": "function",
+          "name": "updateConnectorGeometry",
+          "line": 676
+        },
+        {
+          "kind": "function",
+          "name": "scheduleResume",
+          "line": 864
+        },
+        {
+          "kind": "function",
+          "name": "applyActiveApp",
+          "line": 876
+        },
+        {
+          "kind": "function",
+          "name": "initTestimonialsSlider",
+          "line": 918
+        },
+        {
+          "kind": "function",
+          "name": "getLogicalIndex",
+          "line": 956
+        },
+        {
+          "kind": "function",
+          "name": "buildDots",
+          "line": 960
+        },
+        {
+          "kind": "function",
+          "name": "applyTransform",
+          "line": 976
+        },
+        {
+          "kind": "function",
+          "name": "normalizeBoundary",
+          "line": 998
+        },
+        {
+          "kind": "function",
+          "name": "step",
+          "line": 1008
+        },
+        {
+          "kind": "function",
+          "name": "goToLogical",
+          "line": 1014
+        },
+        {
+          "kind": "function",
+          "name": "handleResize",
+          "line": 1025
+        },
+        {
+          "kind": "function",
+          "name": "observeSectionReveal",
+          "line": 1092
+        },
+        {
+          "kind": "function",
+          "name": "initScrollSectionReveals",
+          "line": 1138
+        },
+        {
+          "kind": "function",
+          "name": "initEnquiryPopup",
+          "line": 1146
+        }
+      ]
+    },
+    {
+      "path": "style.css",
+      "size": 104900,
+      "mtimeMs": 1796373809533.8357,
+      "hash": "1391f6e11a89f4b0ec2bad637e6f2a5cf71c6ff01f49abe1319ed356ba5b3602",
+      "locators": [
+        {
+          "kind": "custom-property",
+          "name": "--green-dark",
+          "line": 6
+        },
+        {
+          "kind": "custom-property",
+          "name": "--green-primary",
+          "line": 7
+        },
+        {
+          "kind": "custom-property",
+          "name": "--green-bright",
+          "line": 8
+        },
+        {
+          "kind": "custom-property",
+          "name": "--green-lime",
+          "line": 9
+        },
+        {
+          "kind": "custom-property",
+          "name": "--blue-brand",
+          "line": 10
+        },
+        {
+          "kind": "custom-property",
+          "name": "--blue-brand-hover",
+          "line": 11
+        },
+        {
+          "kind": "custom-property",
+          "name": "--text-dark",
+          "line": 12
+        },
+        {
+          "kind": "custom-property",
+          "name": "--text-muted",
+          "line": 13
+        },
+        {
+          "kind": "custom-property",
+          "name": "--white",
+          "line": 14
+        },
+        {
+          "kind": "custom-property",
+          "name": "--bg-page",
+          "line": 15
+        },
+        {
+          "kind": "custom-property",
+          "name": "--shadow-header",
+          "line": 16
+        },
+        {
+          "kind": "custom-property",
+          "name": "--shadow-dropdown",
+          "line": 17
+        },
+        {
+          "kind": "custom-property",
+          "name": "--container-max",
+          "line": 18
+        },
+        {
+          "kind": "custom-property",
+          "name": "--header-footer-max",
+          "line": 19
+        },
+        {
+          "kind": "custom-property",
+          "name": "--transition",
+          "line": 20
+        },
+        {
+          "kind": "property-use",
+          "name": "--bg-page",
+          "line": 40
+        },
+        {
+          "kind": "property-use",
+          "name": "--text-dark",
+          "line": 41
+        },
+        {
+          "kind": "selector",
+          "name": ".site-header",
+          "line": 67
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar",
+          "line": 77
+        },
+        {
+          "kind": "property-use",
+          "name": "--green-dark",
+          "line": 78
+        },
+        {
+          "kind": "property-use",
+          "name": "--white",
+          "line": 79
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-inner",
+          "line": 87
+        },
+        {
+          "kind": "property-use",
+          "name": "--header-footer-max",
+          "line": 88
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-item",
+          "line": 97
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-item svg",
+          "line": 104
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-phones",
+          "line": 110
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-email a",
+          "line": 118
+        },
+        {
+          "kind": "property-use",
+          "name": "--transition",
+          "line": 119
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-email a:hover",
+          "line": 123
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-sep",
+          "line": 128
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-right",
+          "line": 133
+        },
+        {
+          "kind": "selector",
+          "name": ".top-bar-vdivider",
+          "line": 139
+        },
+        {
+          "kind": "selector",
+          "name": ".social-links",
+          "line": 145
+        },
+        {
+          "kind": "selector",
+          "name": ".social-btn",
+          "line": 151
+        },
+        {
+          "kind": "selector",
+          "name": ".social-btn svg",
+          "line": 163
+        },
+        {
+          "kind": "selector",
+          "name": ".social-btn:hover",
+          "line": 168
+        },
+        {
+          "kind": "selector",
+          "name": ".navbar-wrapper",
+          "line": 176
+        },
+        {
+          "kind": "selector",
+          "name": ".navbar-surface",
+          "line": 182
+        },
+        {
+          "kind": "selector",
+          "name": ".site-header.is-scrolled .navbar-surface",
+          "line": 191
+        },
+        {
+          "kind": "selector",
+          "name": ".navbar-waves",
+          "line": 196
+        },
+        {
+          "kind": "selector",
+          "name": ".wave-corner",
+          "line": 206
+        },
+        {
+          "kind": "selector",
+          "name": ".wave-corner--left",
+          "line": 213
+        },
+        {
+          "kind": "selector",
+          "name": ".wave-corner--right",
+          "line": 217
+        },
+        {
+          "kind": "selector",
+          "name": ".navbar-inner",
+          "line": 222
+        },
+        {
+          "kind": "selector",
+          "name": ".brand-link",
+          "line": 237
+        },
+        {
+          "kind": "selector",
+          "name": ".brand-logo-img",
+          "line": 243
+        },
+        {
+          "kind": "selector",
+          "name": ".main-nav",
+          "line": 253
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-list",
+          "line": 258
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-item",
+          "line": 264
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-link",
+          "line": 268
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-link:hover",
+          "line": 281
+        },
+        {
+          "kind": "property-use",
+          "name": "--green-primary",
+          "line": 282
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-link.is-active",
+          "line": 285
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-link.is-active:hover",
+          "line": 292
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-chevron",
+          "line": 297
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-item.has-dropdown:hover .nav-chevron",
+          "line": 304
+        },
+        {
+          "kind": "selector",
+          "name": ".dropdown-menu",
+          "line": 309
+        },
+        {
+          "kind": "property-use",
+          "name": "--shadow-dropdown",
+          "line": 316
+        },
+        {
+          "kind": "selector",
+          "name": ".nav-item.has-dropdown.is-open .dropdown-menu",
+          "line": 327
+        },
+        {
+          "kind": "selector",
+          "name": ".dropdown-link",
+          "line": 333
+        },
+        {
+          "kind": "selector",
+          "name": ".dropdown-link:hover",
+          "line": 343
+        },
+        {
+          "kind": "selector",
+          "name": ".header-actions",
+          "line": 351
+        },
+        {
+          "kind": "selector",
+          "name": ".btn-quote",
+          "line": 358
+        },
+        {
+          "kind": "selector",
+          "name": ".btn-quote svg",
+          "line": 373
+        },
+        {
+          "kind": "selector",
+          "name": ".btn-quote:hover",
+          "line": 379
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-toggle",
+          "line": 388
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-toggle:hover",
+          "line": 400
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-drawer",
+          "line": 404
+        },
+        {
+          "kind": "property-use",
+          "name": "--shadow-header",
+          "line": 410
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-drawer.is-open",
+          "line": 414
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-nav-list",
+          "line": 418
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-nav-link",
+          "line": 424
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-nav-link.is-active",
+          "line": 437
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-submenu",
+          "line": 442
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-submenu.is-open",
+          "line": 449
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-submenu a",
+          "line": 455
+        },
+        {
+          "kind": "property-use",
+          "name": "--text-muted",
+          "line": 459
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-submenu a:hover",
+          "line": 463
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-drawer-footer",
+          "line": 468
+        },
+        {
+          "kind": "selector",
+          "name": ".mobile-drawer-footer .btn-quote",
+          "line": 477
+        }
+      ]
+    }
+  ]
+}

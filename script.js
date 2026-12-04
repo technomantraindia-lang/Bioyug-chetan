@@ -21,10 +21,24 @@ function initHeaderNavigation() {
   const mobileProductsMenu = document.getElementById('mobileProductsMenu');
   const navLinks = document.querySelectorAll('.main-nav .nav-link');
   const mobileNavLinks = document.querySelectorAll('.mobile-nav-link[href]');
+  let lastScrollY = window.scrollY;
 
   const handleScroll = () => {
     if (!siteHeader) return;
-    siteHeader.classList.toggle('is-scrolled', window.scrollY > 8);
+    const currentScrollY = window.scrollY;
+    const scrollingDown = currentScrollY > lastScrollY;
+    const scrollingUp = currentScrollY < lastScrollY;
+    const mobileMenuIsOpen = mobileDrawer && mobileDrawer.classList.contains('is-open');
+
+    siteHeader.classList.toggle('is-scrolled', currentScrollY > 8);
+
+    if (currentScrollY <= 8 || scrollingUp || mobileMenuIsOpen) {
+      siteHeader.classList.remove('is-hidden');
+    } else if (scrollingDown && currentScrollY > siteHeader.offsetHeight) {
+      siteHeader.classList.add('is-hidden');
+    }
+
+    lastScrollY = currentScrollY;
   };
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();

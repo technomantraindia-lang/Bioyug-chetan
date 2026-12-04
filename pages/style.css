@@ -1669,14 +1669,14 @@
 .prod-cat-thumb {
   position: relative;
   width: 100%;
-  height: 270px;
+  height: 310px;
   background: #f4faf2;
   overflow: hidden;
   border-bottom: 1px solid #ebf4e8;
 }
 
 .prod-cat-thumb--contain {
-  padding: 46px 22px 16px;
+  padding: 18px 22px 16px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1750,12 +1750,18 @@
 
 .prod-cat-title {
   margin: 0 0 16px;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
   font-family: var(--font-heading);
-  font-size: 19.5px;
+  font-size: 19px;
   font-weight: 800;
   color: #0b2c5c;
   line-height: 1.25;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
 }
 
 .prod-cat-title span {
@@ -1766,7 +1772,7 @@
   list-style: none;
   margin: 0 0 20px;
   padding: 0;
-  display: grid;
+  display: none;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
