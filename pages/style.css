@@ -3010,8 +3010,8 @@
 
 .prod-cat-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .prod-cat-card {
@@ -3432,6 +3432,12 @@
   font-size: 16px;
   font-weight: 700;
   color: #0b2c5c;
+}
+
+@media (max-width: 1240px) {
+  .prod-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 1080px) {

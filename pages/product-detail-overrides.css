@@ -902,6 +902,10 @@
   gap: 16px;
 }
 
+.detail-application-grid--4col {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .detail-application-grid article {
   position: relative;
   display: flex;
