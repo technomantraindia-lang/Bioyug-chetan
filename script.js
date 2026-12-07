@@ -1447,3 +1447,38 @@ function initEnquiryPopup() {
     syncModelHint();
   });
 }
+
+/* ==========================================================================
+   PRODUCT DETAIL APPLICATIONS — SINGLE-ROW INFINITE MARQUEE
+   ========================================================================== */
+function initProductAppMarquee() {
+  const grids = document.querySelectorAll('.product-detail-page .detail-application-grid');
+  if (!grids.length) return;
+
+  grids.forEach((grid) => {
+    const items = Array.from(grid.children);
+    if (!items.length) return;
+
+    if (!grid.parentElement || !grid.parentElement.classList.contains('detail-app-marquee')) {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'detail-app-marquee';
+      grid.parentNode.insertBefore(wrapper, grid);
+      wrapper.appendChild(grid);
+    }
+
+    if (!grid.dataset.marqueeReady) {
+      items.forEach((item) => {
+        const clone = item.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        grid.appendChild(clone);
+      });
+      grid.dataset.marqueeReady = '1';
+    }
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initProductAppMarquee);
+} else {
+  initProductAppMarquee();
+}
