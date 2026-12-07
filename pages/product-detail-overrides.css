@@ -13,6 +13,73 @@
   background: #ffffff;
 }
 
+/* Product Detail Hero Banner — Crisp 2-Line Title & Single-Line Breadcrumb */
+.product-detail-page .contact-hero-banner {
+  min-height: 250px;
+}
+
+.product-detail-page .contact-banner-container {
+  align-items: center;
+  gap: 28px;
+}
+
+.product-detail-page .contact-banner-content {
+  flex: 1 1 520px;
+  max-width: 680px;
+  padding: 36px 0;
+}
+
+.product-detail-page .contact-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(241, 250, 238, 0.96);
+  border: 1px solid #cce9c3;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #364b5d;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(24, 92, 16, 0.06);
+}
+
+.product-detail-page .contact-breadcrumb a,
+.product-detail-page .contact-breadcrumb-sep {
+  flex-shrink: 0;
+}
+
+.product-detail-page .contact-breadcrumb [aria-current="page"] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #16324f;
+  font-weight: 700;
+}
+
+.product-detail-page .contact-banner-title {
+  margin: 0;
+  font-size: clamp(26px, 2.7vw, 38px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+
+.product-detail-page .contact-banner-title-navy,
+.product-detail-page .contact-banner-title-green {
+  display: block;
+}
+
+.product-detail-page .contact-banner-visual {
+  flex: 0 1 430px;
+}
+
+.product-detail-page .contact-banner-machine {
+  height: clamp(210px, 20vw, 275px);
+}
+
 /* --------------------------------------------------------------------------
    CURATED FULL-WIDTH ARCHITECTURAL SECTION BANDS
    -------------------------------------------------------------------------- */
@@ -1199,5 +1266,13 @@
   .detail-application-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
+  }
+
+  .product-detail-page .contact-banner-content {
+    padding: 22px 0 12px;
+  }
+
+  .product-detail-page .contact-banner-title {
+    font-size: clamp(22px, 5.6vw, 29px);
   }
 }
