@@ -3,10 +3,10 @@
 > The full source locator is stored locally in .technomantra/workspace-index.json and is never injected wholesale. The native resolver supplies only the best task candidates. Hashes identify content versions; reread only a stale target before patching.
 
 - Workspace: bioyug
-- Indexed: 16 source files
-- Reused unchanged: 13
-- Rescanned: 3
-- Built: 2026-12-04T08:45:29.307Z
+- Indexed: 29 source files
+- Reused unchanged: 3
+- Rescanned: 26
+- Built: 2026-12-07T05:24:23.237Z
 
 ## Retrieval policy
 - The native resolver reads the local index and injects at most five task-ranked candidate paths/locators.

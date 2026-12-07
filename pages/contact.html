@@ -127,11 +127,15 @@
                   </svg>
                 </a>
                 <ul class="dropdown-menu" aria-label="Products submenu">
-                  <li><a href="products/mono-layer-blown-film-plant.html" class="dropdown-link">Biodegradable / Compostable Mono Layer Blown Film Plant</a></li>
-                  <li><a href="products/two-layer-blown-film-plant.html" class="dropdown-link">Biodegradable / Compostable Two Layer Blown Film Plant</a></li>
-                  <li><a href="products/bottom-sealing-cutting-machine.html" class="dropdown-link">Bottom Sealing Cutting Machine</a></li>
-                  <li><a href="products/handle-punching-machine.html" class="dropdown-link">Handle Punching Machine</a></li>
-                  <li><a href="products/punch-waste-recycling-machine.html" class="dropdown-link">Punch Waste Recycling Machine</a></li>
+                  <li><a href="products/mono-layer-blown-film-plant.html" class="dropdown-link">Biodegradable /
+                      Compostable Mono Layer Blown Film Plant</a></li>
+                  <li><a href="products/two-layer-blown-film-plant.html" class="dropdown-link">Biodegradable /
+                      Compostable Two Layer Blown Film Plant</a></li>
+                  <li><a href="products/bottom-sealing-cutting-machine.html" class="dropdown-link">Bottom Sealing
+                      Cutting Machine</a></li>
+                  <li><a href="products/handle-punching-machine.html" class="dropdown-link">Bag Handle Punching Machine</a>
+                  </li>
+                  <li><a href="products/punch-waste-recycling-machine.html" class="dropdown-link">Compostable Punch Waste Recycling Machine</a></li>
                 </ul>
               </li>
               <li class="nav-item">
@@ -184,28 +188,19 @@
               </svg>
             </button>
             <div class="mobile-submenu" id="mobileProductsMenu">
-              <a href="products/mono-layer-blown-film-plant.html">Biodegradable / Compostable Mono Layer Blown Film Plant</a>
-              <a href="products/two-layer-blown-film-plant.html">Biodegradable / Compostable Two Layer Blown Film Plant</a>
+              <a href="products/mono-layer-blown-film-plant.html">Biodegradable / Compostable Mono Layer Blown Film
+                Plant</a>
+              <a href="products/two-layer-blown-film-plant.html">Biodegradable / Compostable Two Layer Blown Film
+                Plant</a>
               <a href="products/bottom-sealing-cutting-machine.html">Bottom Sealing Cutting Machine</a>
-              <a href="products/handle-punching-machine.html">Handle Punching Machine</a>
-              <a href="products/punch-waste-recycling-machine.html">Punch Waste Recycling Machine</a>
+              <a href="products/handle-punching-machine.html">Bag Handle Punching Machine</a>
+              <a href="products/punch-waste-recycling-machine.html">Compostable Punch Waste Recycling Machine</a>
             </div>
           </li>
           <li><a href="application.html" class="mobile-nav-link">Applications</a></li>
           <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
           <li><a href="contact.html" class="mobile-nav-link is-active" aria-current="page">Contact Us</a></li>
         </ul>
-
-        <div class="mobile-drawer-footer">
-          <a href="#inquirySection" class="btn-quote">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"
-              stroke-linejoin="round" aria-hidden="true">
-              <line x1="22" y1="2" x2="11" y2="13" />
-              <polygon points="22 2 15 22 11 13 2 9 22 2" />
-            </svg>
-            <span>Get a Quote</span>
-          </a>
-        </div>
       </div>
     </div>
   </header>
@@ -289,6 +284,10 @@
                 <span class="contact-channel-body">
                   <span class="contact-channel-label">CALL US DIRECTLY</span>
                   <strong class="contact-channel-val">+91 90335 35390 | +91 98252 17782<br />+91 97251 16009</strong>
+                  <strong class="contact-channel-val contact-channel-phones"><span class="contact-phone-num">+91 90335
+                      35390</span><span class="contact-phone-sep" aria-hidden="true">|</span><span
+                      class="contact-phone-num">+91 98252 17782</span><span class="contact-phone-sep"
+                      aria-hidden="true">|</span><span class="contact-phone-num">+91 97251 16009</span></strong>
                 </span>
                 <span class="contact-channel-arrow" aria-hidden="true">
                   <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -480,8 +479,9 @@
                       aria-label="Location City" />
                   </div>
 
-                  <!-- Machine Model Required * (Full Width Two-Line Select) -->
-                  <div class="contact-field contact-field--full contact-field--model-select">
+                  <!-- Machine Model Required * (Full Width Custom Styled Dropdown) -->
+                  <div class="contact-field contact-field--full contact-field--model-select" id="modelDropdownField"
+                    tabindex="0" role="combobox" aria-expanded="false" aria-haspopup="listbox">
                     <span class="contact-field-icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="currentColor">
                         <path
@@ -490,19 +490,17 @@
                     </span>
                     <div class="contact-model-label-stack">
                       <span class="contact-model-heading" id="modelDisplayHeading">Machine Model Required *</span>
-                      <span class="contact-model-hint" id="modelDisplayHint">e.g. AE-2035, AE-2040, AE-2045, Rotating
-                        Die, Double Winder</span>
+                      <span class="contact-model-hint" id="modelDisplayHint">Select from our 5 flagship machines</span>
                     </div>
-                    <select id="inqModel" name="model" aria-label="Machine Model Required" required>
+                    <select id="inqModel" name="model" aria-label="Machine Model Required" required tabindex="-1">
                       <option value="">Machine Model Required *</option>
-                      <option value="AE-2035 (35mm Screw Blown Film Plant)">AE-2035 (35mm Screw Blown Film Plant)
-                      </option>
-                      <option value="AE-2040 (40mm Screw Blown Film Plant)">AE-2040 (40mm Screw Blown Film Plant)
-                      </option>
-                      <option value="AE-2045 (45mm Screw Blown Film Plant)">AE-2045 (45mm Screw Blown Film Plant)
-                      </option>
-                      <option value="Rotating Die / Bio Die Head / Double Winder">Optional Attachments (Rotating Die /
-                        Bio Die / Double Winder)</option>
+                      <option value="Biodegradable / Compostable Mono Layer Blown Film Plant">Biodegradable /
+                        Compostable Mono Layer Blown Film Plant</option>
+                      <option value="Biodegradable / Compostable Two Layer Blown Film Plant">Biodegradable / Compostable
+                        Two Layer Blown Film Plant</option>
+                      <option value="Bottom Sealing Cutting Machine">Bottom Sealing Cutting Machine</option>
+                      <option value="Bag Handle Punching Machine">Bag Handle Punching Machine</option>
+                      <option value="Compostable Punch Waste Recycling Machine">Compostable Punch Waste Recycling Machine</option>
                     </select>
                     <span class="contact-select-arrow" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -510,6 +508,37 @@
                         <polyline points="6 9 12 15 18 9" />
                       </svg>
                     </span>
+                    <ul class="contact-model-menu" id="modelDropdownMenu" role="listbox" aria-label="Machine Models">
+                      <li class="contact-model-option" role="option"
+                        data-value="Biodegradable / Compostable Mono Layer Blown Film Plant"><span>Biodegradable /
+                          Compostable Mono Layer Blown Film Plant</span><svg viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg></li>
+                      <li class="contact-model-option" role="option"
+                        data-value="Biodegradable / Compostable Two Layer Blown Film Plant"><span>Biodegradable /
+                          Compostable Two Layer Blown Film Plant</span><svg viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg></li>
+                      <li class="contact-model-option" role="option" data-value="Bottom Sealing Cutting Machine">
+                        <span>Bottom Sealing Cutting Machine</span><svg viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </li>
+                      <li class="contact-model-option" role="option" data-value="Bag Handle Punching Machine"><span>Bag Handle Punching Machine</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg></li>
+                      <li class="contact-model-option" role="option"
+                        data-value="Compostable Punch Waste Recycling Machine">
+                        <span>Compostable Punch Waste Recycling Machine</span><svg viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </li>
+                    </ul>
                   </div>
 
                   <!-- Your Requirement / Project Details * -->
@@ -798,12 +827,15 @@
         <div class="footer-col">
           <h3 class="footer-heading">Our Products</h3>
           <span class="footer-accent-line" aria-hidden="true"></span>
-                    <ul class="footer-links">
-            <li><a href="products/mono-layer-blown-film-plant.html"><span class="footer-chevron">&gt;</span> Biodegradable / Compostable Mono Layer Blown Film Plant</a></li>
-            <li><a href="products/two-layer-blown-film-plant.html"><span class="footer-chevron">&gt;</span> Biodegradable / Compostable Two Layer Blown Film Plant</a></li>
-            <li><a href="products/bottom-sealing-cutting-machine.html"><span class="footer-chevron">&gt;</span> Bottom Sealing Cutting Machine</a></li>
-            <li><a href="products/handle-punching-machine.html"><span class="footer-chevron">&gt;</span> Handle Punching Machine</a></li>
-            <li><a href="products/punch-waste-recycling-machine.html"><span class="footer-chevron">&gt;</span> Punch Waste Recycling Machine</a></li>
+          <ul class="footer-links">
+            <li><a href="products/mono-layer-blown-film-plant.html"><span class="footer-chevron">&gt;</span>
+                Biodegradable / Compostable Mono Layer Blown Film Plant</a></li>
+            <li><a href="products/two-layer-blown-film-plant.html"><span class="footer-chevron">&gt;</span>
+                Biodegradable / Compostable Two Layer Blown Film Plant</a></li>
+            <li><a href="products/bottom-sealing-cutting-machine.html"><span class="footer-chevron">&gt;</span> Bottom
+                Sealing Cutting Machine</a></li>
+            <li><a href="products/handle-punching-machine.html"><span class="footer-chevron">&gt;</span> Bag Handle Punching Machine</a></li>
+            <li><a href="products/punch-waste-recycling-machine.html"><span class="footer-chevron">&gt;</span> Compostable Punch Waste Recycling Machine</a></li>
           </ul>
         </div>
 
@@ -962,18 +994,51 @@
       const statusEl = document.getElementById('contactFormStatus');
       if (!form || !statusEl) return;
 
+      const modelField = document.getElementById('modelDropdownField');
+      const modelMenu = document.getElementById('modelDropdownMenu');
       const modelSelect = document.getElementById('inqModel');
       const modelHeading = document.getElementById('modelDisplayHeading');
       const modelHint = document.getElementById('modelDisplayHint');
-      if (modelSelect && modelHeading && modelHint) {
-        modelSelect.addEventListener('change', function () {
-          if (modelSelect.value) {
-            modelHeading.textContent = modelSelect.value;
-            modelHint.textContent = 'Selected machine model';
-          } else {
-            modelHeading.textContent = 'Machine Model Required *';
-            modelHint.textContent = 'e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder';
+      const modelOptions = modelMenu ? Array.from(modelMenu.querySelectorAll('.contact-model-option')) : [];
+
+      function syncModelDisplay(val) {
+        if (val) {
+          modelHeading.textContent = val;
+          modelHint.textContent = 'Selected machine model';
+        } else {
+          modelHeading.textContent = 'Machine Model Required *';
+          modelHint.textContent = 'Select from our 5 flagship machines';
+        }
+        modelOptions.forEach(function (opt) {
+          opt.classList.toggle('is-selected', opt.getAttribute('data-value') === val);
+        });
+      }
+
+      if (modelField && modelSelect && modelHeading && modelHint) {
+        modelField.addEventListener('click', function (e) {
+          const optionEl = e.target.closest('.contact-model-option');
+          if (optionEl) {
+            const val = optionEl.getAttribute('data-value') || '';
+            modelSelect.value = val;
+            syncModelDisplay(val);
+            modelField.classList.remove('is-open');
+            modelField.setAttribute('aria-expanded', 'false');
+            return;
           }
+          const willOpen = !modelField.classList.contains('is-open');
+          modelField.classList.toggle('is-open', willOpen);
+          modelField.setAttribute('aria-expanded', String(willOpen));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!modelField.contains(e.target)) {
+            modelField.classList.remove('is-open');
+            modelField.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        modelSelect.addEventListener('change', function () {
+          syncModelDisplay(modelSelect.value);
         });
       }
 
@@ -996,8 +1061,7 @@
         statusEl.hidden = false;
         form.reset();
         if (modelHeading && modelHint) {
-          modelHeading.textContent = 'Machine Model Required *';
-          modelHint.textContent = 'e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder';
+          syncModelDisplay('');
         }
       });
     })();

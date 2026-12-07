@@ -4,9 +4,9 @@
 
 - Workspace: bioyug
 - Technology: HTML/CSS/JavaScript
-- Active file at refresh: None
-- Local code graph: 9 files · 7 edges · 0 matched flows
-- Refreshed: 2026-12-04T08:45:30.316Z
+- Active file at refresh: index.html
+- Local code graph: 15 files · 12 edges · 0 matched flows
+- Refreshed: 2026-12-07T05:23:56.795Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static
@@ -19,10 +19,17 @@
 - pages/application.html
 - pages/contact.html
 - pages/gallery.html
+- pages/product-detail-overrides.css
 - pages/products.html
+- pages/products/bottom-sealing-cutting-machine.html
+- pages/products/handle-punching-machine.html
+- pages/products/mono-layer-blown-film-plant.html
+- pages/products/punch-waste-recycling-machine.html
+- pages/products/two-layer-blown-film-plant.html
 - pages/style.css
 
 ### Styles
+- pages/product-detail-overrides.css
 - pages/style.css
 - style.css
 
@@ -30,20 +37,33 @@
 - .vscode/settings.json
 
 ## High-value project files
-- .vscode/settings.json
 - index.html
+- .vscode/settings.json
 - pages/about.html
 - pages/application.html
 - pages/contact.html
 - pages/gallery.html
+- pages/product-detail-overrides.css
 - pages/products.html
+- pages/products/bottom-sealing-cutting-machine.html
+- pages/products/handle-punching-machine.html
+- pages/products/mono-layer-blown-film-plant.html
+- pages/products/punch-waste-recycling-machine.html
+- pages/products/two-layer-blown-film-plant.html
 - pages/style.css
 - style.css
+- .clinerules/05-technomantra-execution-mode.md
+- .clinerules/06-technomantra-developer-mode.md
 - .clinerules/07-technomantra-eco-execution.md
+- .clinerules/08-technomantra-task-watchdog.md
+- .clinerules/09-technomantra-multitask-isolation.md
 - .clinerules/10-technomantra-project-memory.md
 - .clinerules/11-technomantra-code-knowledge.md
 - .clinerules/11-technomantra-patch-index.md
 - .clinerules/12-technomantra-task-capsules.md
+- .clinerules/13-technomantra-runtime-price-optimizer.md
+- .clinerules/14-technomantra-adaptive-cost-optimizer.md
+- .clinerules/15-technomantra-fast-coding-engine.md
 - .clinerules/90-technomantra-selected-agent.md
 - .technomantra/workspace-index.json
 - script.js
