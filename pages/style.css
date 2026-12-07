@@ -3770,17 +3770,15 @@
 .about-portal-scene {
   position: relative;
   width: 100%;
-  min-height: 590px;
-  border-radius: 0 460px 190px 0 / 0 440px 230px 0;
+  min-height: 560px;
+  border-radius: 0;
   overflow: hidden;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
-  background: #d8eefc;
-  box-shadow:
-    8px -2px 0 0 #ffffff,
-    17px 2px 0 0 #7de33f,
-    0 22px 46px -22px rgba(10, 42, 74, 0.28);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
 }
 
 .about-portal-bg {
@@ -3796,36 +3794,25 @@
 }
 
 .about-portal-machine-wrap {
-  position: relative;
+  position: absolute;
+  inset: 0;
   z-index: 2;
   width: 100%;
-  padding: 34px 36px 56px 14px;
+  height: 100%;
+  padding: 0;
   display: flex;
-  justify-content: center;
-}
-
-.about-portal-machine-wrap::before {
-  content: '';
-  position: absolute;
-  left: 10%;
-  right: 14%;
-  bottom: 48px;
-  height: 20px;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at center, rgba(10, 24, 20, 0.36) 0%, transparent 76%);
-  filter: blur(4px);
-  z-index: 0;
 }
 
 .about-portal-machine {
   position: relative;
   z-index: 1;
-  width: auto;
-  max-width: 96%;
-  max-height: 470px;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
   display: block;
-  filter: drop-shadow(0 8px 14px rgba(8, 22, 16, 0.2));
 }
 
 /* Right Story & Eyebrow */
@@ -5329,13 +5316,15 @@
   }
 
   .about-portal-scene {
-    min-height: 235px;
+    min-height: 260px;
     border-radius: 20px;
     box-shadow: 0 14px 28px rgba(15, 52, 48, 0.12);
   }
 
   .about-portal-machine {
-    max-height: 205px;
+    width: 100%;
+    height: 100%;
+    max-height: none;
   }
 
   .about-pillars-eyebrow-bar {
