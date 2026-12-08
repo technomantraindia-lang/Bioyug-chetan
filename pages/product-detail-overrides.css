@@ -1507,3 +1507,723 @@
     font-size: clamp(21px, 5.4vw, 27px);
   }
 }
+
+/* --------------------------------------------------------------------------
+   BIOYUG-R75 SPECIFICATION CARD
+   Scoped to the punch-waste product so other product tables stay unchanged.
+   -------------------------------------------------------------------------- */
+.punch-recycling-product-page #specification .detail-table-wrap {
+  overflow: hidden;
+  border: 0;
+  border-radius: 26px;
+  padding: 12px;
+  background: linear-gradient(145deg, #ffffff 0%, #f4fbf4 100%);
+  box-shadow: 0 24px 60px rgba(8, 38, 78, 0.13), 0 2px 0 rgba(69, 183, 30, 0.28);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap::before {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 0 auto 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #45b929, #0c477e);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table {
+  min-width: 0;
+  border-collapse: separate;
+  border-spacing: 0 7px;
+  color: #172f5d;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead tr {
+  background: transparent;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th {
+  padding: 20px 24px;
+  border: 0;
+  background: linear-gradient(135deg, #092b62 0%, #123f7e 100%);
+  text-align: left;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+  width: 34%;
+  padding-left: 24px;
+  border-radius: 16px 0 0 16px;
+  background: linear-gradient(135deg, #09275b 0%, #0f3974 100%);
+  color: #e4f7d6;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  border-radius: 0 16px 16px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #123f7e 0%, #116b70 100%);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap .spec-model-name {
+  font-size: 18px;
+  letter-spacing: 0.01em;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th small {
+  margin-top: 8px;
+  padding: 4px 11px;
+  border-color: rgba(143, 240, 81, 0.5);
+  background: rgba(94, 213, 55, 0.18);
+  color: #b8ff8e;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  position: relative;
+  padding: 15px 20px;
+  border: 0;
+  border-top: 1px solid #e4eee5;
+  border-bottom: 1px solid #e4eee5;
+  background: #ffffff;
+  vertical-align: middle;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th {
+  width: 34%;
+  border-left: 4px solid #53bc2a;
+  border-radius: 12px 0 0 12px;
+  background: #f7fbf7;
+  color: #133875;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  border-right: 1px solid #e4eee5;
+  border-radius: 0 12px 12px 0;
+  color: #20365e;
+  text-align: right;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover td {
+  background: #eef9ea;
+  transform: translateY(-1px);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight td {
+  border-top-color: #cbe8bd;
+  border-bottom-color: #cbe8bd;
+  background: linear-gradient(90deg, #effae9, #ffffff);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-highlight td strong {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e0f4d6;
+  color: #237d19;
+  font-size: 14px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-output th,
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-output td {
+  border-top-color: #b8dca8;
+  border-bottom-color: #b8dca8;
+  background: linear-gradient(90deg, #e5f8dc, #f5fceb);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-output td span {
+  padding: 7px 14px;
+  background: linear-gradient(135deg, #45b922, #19740f);
+  box-shadow: 0 5px 12px rgba(42, 145, 27, 0.2);
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .punch-recycling-product-page #specification .detail-table-wrap {
+    border-radius: 20px;
+    padding: 8px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap table {
+    border-spacing: 0 5px;
+    font-size: 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th {
+    padding: 14px 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+  .punch-recycling-product-page #specification .detail-table-wrap tbody th {
+    width: 42%;
+    padding-left: 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+    font-size: 10px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap .spec-model-name {
+    font-size: 14px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th small {
+    font-size: 8px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody th,
+  .punch-recycling-product-page #specification .detail-table-wrap tbody td {
+    padding: 12px 10px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody th {
+    font-size: 11.5px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody td {
+    font-size: 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-highlight td strong,
+  .punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-output td span {
+    padding: 5px 8px;
+    font-size: 10.5px;
+  }
+}
+
+/* Premium card grid for the single Bioyug-R75 model. */
+.punch-recycling-product-page #specification .detail-table-wrap {
+  overflow: visible;
+  padding: 18px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #ffffff 0%, #f1faf1 100%);
+  box-shadow: 0 26px 70px rgba(7, 36, 73, 0.14), inset 0 0 0 1px rgba(75, 181, 44, 0.16);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table {
+  display: block;
+  width: 100%;
+  border-spacing: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead,
+.punch-recycling-product-page #specification .detail-table-wrap tbody {
+  display: block;
+  width: 100%;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead tr {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(7, 45, 91, 0.17);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  width: auto;
+  border-radius: 0;
+  border: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+  display: flex;
+  align-items: center;
+  padding-left: 26px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  padding: 20px 24px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 16px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  min-height: 76px;
+  overflow: hidden;
+  border: 1px solid #dcebdd;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(16, 61, 42, 0.07);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 26px rgba(16, 61, 42, 0.12);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover td {
+  transform: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output {
+  grid-column: 1 / -1;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  display: flex;
+  align-items: center;
+  width: auto;
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th {
+  border-left: 0;
+  border-right: 1px solid #e3eee4;
+  background: linear-gradient(135deg, #f3faf1, #fbfefb);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  justify-content: flex-end;
+  background: #ffffff;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output {
+  border-color: #bfe4b0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight td {
+  background: linear-gradient(135deg, #eaf9e3 0%, #ffffff 78%);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output td {
+  background: linear-gradient(135deg, #e2f7d9 0%, #f8fdf5 78%);
+}
+
+@media (max-width: 760px) {
+  .punch-recycling-product-page #specification .detail-table-wrap {
+    padding: 10px;
+    border-radius: 22px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead tr {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+    padding-left: 14px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+    padding: 14px 10px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    margin-top: 11px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody tr {
+    min-height: 64px;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+}
+
+/* Final classic table presentation for the Bioyug-R75 specifications. */
+.punch-recycling-product-page #specification .detail-table-wrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 12px;
+  border: 1px solid #d6e8d8;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #ffffff 0%, #f3faf3 100%);
+  box-shadow: 0 22px 54px rgba(8, 38, 78, 0.12);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap::before {
+  width: 64px;
+  height: 4px;
+  margin-bottom: 12px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table,
+.punch-recycling-product-page #specification .detail-table-wrap thead,
+.punch-recycling-product-page #specification .detail-table-wrap tbody {
+  display: table;
+  width: 100%;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table {
+  min-width: 720px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead {
+  display: table-header-group;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody {
+  display: table-row-group;
+  margin-top: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tr {
+  display: table-row;
+  transform: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead tr {
+  display: table-row;
+  overflow: visible;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  display: table-cell;
+  width: auto;
+  padding: 19px 22px;
+  border: 0;
+  border-bottom: 3px solid #59c72c;
+  border-radius: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+  width: 36%;
+  border-radius: 16px 0 0 0;
+  padding-left: 24px;
+  text-align: left;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  border-radius: 0 16px 0 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr {
+  display: table-row;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transition: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output {
+  display: table-row;
+  grid-column: auto;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  display: table-cell;
+  width: auto;
+  min-width: 0;
+  padding: 14px 20px;
+  border: 0;
+  border-bottom: 1px solid #deebe0;
+  border-radius: 0;
+  vertical-align: middle;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th {
+  width: 36%;
+  border-right: 1px solid #dceadf;
+  border-left: 4px solid transparent;
+  background: #f5faf5;
+  color: #123873;
+  text-align: left;
+  font-size: 14px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  background: #ffffff;
+  color: #20365e;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:nth-child(even) th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:nth-child(even) td {
+  background: #fbfefb;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover td {
+  background: #eef9e9;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:first-child th {
+  border-top-left-radius: 12px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:first-child td {
+  border-top-right-radius: 12px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:last-child th {
+  border-bottom-left-radius: 12px;
+  border-bottom: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:last-child td {
+  border-bottom-right-radius: 12px;
+  border-bottom: 0;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight td {
+  background: #edf9e9;
+  border-bottom-color: #c9e9bd;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th {
+  border-left-color: #4dbb26;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output td {
+  background: #e5f8dc;
+  border-bottom: 0;
+  border-top: 1px solid #b9dda9;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output th {
+  border-left-color: #35a51c;
+  border-bottom-left-radius: 12px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output td {
+  border-bottom-right-radius: 12px;
+}
+
+@media (max-width: 760px) {
+  .punch-recycling-product-page #specification .detail-table-wrap {
+    padding: 8px;
+    border-radius: 20px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap table {
+    min-width: 650px;
+    font-size: 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th,
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+  .punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+    padding: 14px 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap tbody th,
+  .punch-recycling-product-page #specification .detail-table-wrap tbody td {
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+}
+
+/* One consistent table treatment: no separate dark header or special row cards. */
+.punch-recycling-product-page #specification .detail-table-wrap {
+  overflow-x: auto;
+  padding: 10px;
+  border: 1px solid #d5e6d7;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(8, 38, 78, 0.1);
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap::before {
+  display: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table,
+.punch-recycling-product-page #specification .detail-table-wrap thead,
+.punch-recycling-product-page #specification .detail-table-wrap tbody,
+.punch-recycling-product-page #specification .detail-table-wrap tr {
+  display: table;
+  width: 100%;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap table {
+  min-width: 700px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead {
+  display: table-header-group;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody {
+  display: table-row-group;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead tr,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr {
+  display: table-row;
+  transform: none;
+  box-shadow: none;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child,
+.punch-recycling-product-page #specification .detail-table-wrap tbody th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  display: table-cell;
+  width: auto;
+  border: 0;
+  border-bottom: 1px solid #dce9df;
+  border-radius: 0;
+  background: #ffffff;
+  color: #123873;
+  vertical-align: middle;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child,
+.punch-recycling-product-page #specification .detail-table-wrap thead th:last-child {
+  padding: 16px 20px;
+  border-bottom: 2px solid #4dbb26;
+  background: #f4faf4;
+  color: #123873;
+  text-align: center;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th:first-child {
+  width: 36%;
+  text-align: left;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap .spec-model-name {
+  color: #123873;
+  font-size: 17px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap thead th small {
+  margin-top: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #32951f;
+  font-size: 9px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  padding: 14px 20px;
+  font-size: 14px;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody th {
+  width: 36%;
+  border-right: 1px solid #dce9df;
+  border-left: 4px solid transparent;
+  background: #f8fcf8;
+  text-align: left;
+  font-weight: 700;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody td {
+  background: #ffffff;
+  color: #20365e;
+  text-align: center;
+  font-weight: 600;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:nth-child(even) th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:nth-child(even) td {
+  background: #fbfefb;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:hover td {
+  background: #f4fbf2;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight td,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output td {
+  border-top: 0;
+  border-bottom: 1px solid #dce9df;
+  background: #ffffff;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-highlight th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr.spec-row-output th {
+  border-left-color: transparent;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-highlight td strong,
+.punch-recycling-product-page #specification .detail-table-wrap tr.spec-row-output td span {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #20365e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:last-child th,
+.punch-recycling-product-page #specification .detail-table-wrap tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .punch-recycling-product-page #specification .detail-table-wrap {
+    padding: 7px;
+    border-radius: 18px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap table {
+    min-width: 640px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap thead th,
+  .punch-recycling-product-page #specification .detail-table-wrap tbody th,
+  .punch-recycling-product-page #specification .detail-table-wrap tbody td {
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  .punch-recycling-product-page #specification .detail-table-wrap .spec-model-name {
+    font-size: 14px;
+  }
+}

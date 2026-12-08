@@ -4,9 +4,9 @@
 
 - Workspace: bioyug
 - Indexed: 29 source files
-- Reused unchanged: 3
-- Rescanned: 26
-- Built: 2026-12-07T05:24:23.237Z
+- Reused unchanged: 27
+- Rescanned: 2
+- Built: 2026-12-08T08:00:35.341Z
 
 ## Retrieval policy
 - The native resolver reads the local index and injects at most five task-ranked candidate paths/locators.

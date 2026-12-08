@@ -5,7 +5,7 @@
 - Indexed source files: 15
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-12-07T05:23:56.793Z
+- Updated: 2026-12-08T07:47:31.490Z
 
 ## Dependency edges
 - IMPORT index.html -> style.css, script.js
@@ -33,7 +33,7 @@
 - UI pages/contact.html: #siteHeader, #hdrWaveLight, #hdrWaveDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #contactBannerTitle, #inquirySection, #inquirySectionTitle, #inquiryFormTitle, #contactInquiryForm
 - UI pages/gallery.html: #siteHeader, #hdrWaveLight, #hdrWaveDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #galleryBannerTitle, #galleryShowcase, #ourGalleryTitle, #galleryGrid, #get-quote
 - UI pages/product-detail-overrides.css: .product-detail-page, #ffffff, .contact-hero-banner, .contact-banner-container, .contact-banner-content, .contact-breadcrumb, #cce9c3, .contact-breadcrumb-sep, .contact-banner-title, .contact-banner-title-navy, .contact-banner-title-green, .contact-banner-visual, .contact-banner-machine, .detail-band
-- UI pages/products.html: #siteHeader, #hdrWaveLight, #hdrWaveDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #productsBannerTitle, #productCategories, #machinesCatHeading, #modelComparison, #compHeading
+- UI pages/products.html: #siteHeader, #hdrWaveLight, #hdrWaveDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #productsBannerTitle, #productCategories, #machinesCatHeading, #get-quote, #ctaLeafGradA
 - UI pages/products/bottom-sealing-cutting-machine.html: #siteHeader, #detailHdrLight, #detailHdrDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #detailBannerTitle, #detailMainImage, #detailTitle, #overview, #features
 - UI pages/products/handle-punching-machine.html: #siteHeader, #detailHdrLight, #detailHdrDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #detailBannerTitle, #detailMainImage, #detailTitle, #overview, #features
 - UI pages/products/mono-layer-blown-film-plant.html: #siteHeader, #detailHdrLight, #detailHdrDark, #productsDropdown, #productsToggle, #mobileMenuToggle, #mobileDrawer, #mobileProductsBtn, #mobileProductsMenu, #detailBannerTitle, #detailMainImage, #detailTitle, #overview, #features
