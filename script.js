@@ -1521,8 +1521,6 @@ function initMonoLayerGallery() {
     thumbnail.addEventListener('click', () => showImage(index));
   });
 
-  gallery.addEventListener('mouseenter', stop);
-  gallery.addEventListener('mouseleave', () => showImage(activeIndex, true));
   gallery.addEventListener('focusin', stop);
   gallery.addEventListener('focusout', (event) => {
     if (!gallery.contains(event.relatedTarget)) showImage(activeIndex, true);

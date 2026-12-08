@@ -5431,14 +5431,15 @@
   }
 
   .about-why-text {
+    position: static;
     width: 100%;
     padding-right: 0;
   }
 
   .about-why-num {
     position: absolute;
-    top: 14px;
-    right: 16px;
+    top: 16px;
+    right: 18px;
     z-index: 3;
     margin: 0;
   }
