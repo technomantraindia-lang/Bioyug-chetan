@@ -1293,7 +1293,9 @@
   }
 
   .detail-highlight {
-    padding: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 12px 13px;
     gap: 8px;
     border-radius: 12px;
   }
@@ -1477,6 +1479,29 @@
 
   .detail-table-wrap tbody tr:nth-child(even) th {
     background: #ffffff;
+  }
+
+  /* 2-Column Specification Tables Fit Cleanly Without Horizontal Scroll */
+  .detail-table-wrap table:has(thead th:nth-child(2):last-child) {
+    min-width: 100%;
+    width: 100%;
+  }
+
+  .detail-table-wrap table:has(thead th:nth-child(2):last-child) thead th:first-child,
+  .detail-table-wrap table:has(thead th:nth-child(2):last-child) tbody th {
+    position: static;
+    width: 46%;
+    min-width: 0;
+    box-shadow: none;
+  }
+
+  .detail-table-wrap table:has(thead th:nth-child(2):last-child) thead th:first-child {
+    background: rgba(6, 26, 58, 0.28);
+  }
+
+  .detail-table-wrap table:has(thead th:nth-child(2):last-child) tbody td {
+    text-align: left;
+    word-break: break-word;
   }
 
   .detail-section-header p {
