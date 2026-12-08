@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "bioyug",
-  "builtAt": "2026-12-08T08:00:35.341Z",
-  "reason": "file saved",
+  "builtAt": "2026-12-08T08:33:41.349Z",
+  "reason": "files renamed",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 27,
-    "rescanned": 2,
+    "reused": 26,
+    "rescanned": 3,
     "skipped": 0
   },
   "files": [
@@ -52,23 +52,23 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 2235,
-      "mtimeMs": 1796716051492.479,
-      "hash": "6e8bca91942e9287cce0f613f2d258c5b18875a2fcfaa8166541cf1ec5ca874c",
+      "size": 2229,
+      "mtimeMs": 1796718806379.6042,
+      "hash": "f91b2510c78f211e00563156be7ca635cb390a727dfe3c32969c7a16acd9c540",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
       "size": 5400,
-      "mtimeMs": 1796716051492.479,
-      "hash": "bb963ea8418f788843b22cfbba705d6159c16b124791dbec4778b0872739ddad",
+      "mtimeMs": 1796718806374.6062,
+      "hash": "df3eec928fbbb08e7a0654db2410b171a6752ed345ca66a3977c82497cdfe8c7",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 700,
-      "mtimeMs": 1796716834240.8188,
-      "hash": "81d9e38f35a6acc7c3ce8f17af3710ab44c72e894a3a3b1c4e6a85e278b4123c",
+      "mtimeMs": 1796718805889.0947,
+      "hash": "a9fd257c8405848f184bd337428ceb0f2e626a6c55a1d8dfce4cdcc2d8547365",
       "locators": []
     },
     {
@@ -2155,9 +2155,9 @@
     },
     {
       "path": "pages/product-detail-overrides.css",
-      "size": 33386,
-      "mtimeMs": 1796631741704.6272,
-      "hash": "ce0140ac5d9f41dc65a95b7fa1edd9fb0c99b8afa98f57f06a03a1d993f62146",
+      "size": 56330,
+      "mtimeMs": 1796718147984.7163,
+      "hash": "60f7e2560bae0815bf00fbb0f623b232579048d3b7f7d845c3a5de929c8022f8",
       "locators": [
         {
           "kind": "selector",
@@ -4195,13 +4195,18 @@
     },
     {
       "path": "pages/products/punch-waste-recycling-machine.html",
-      "size": 42249,
-      "mtimeMs": 1796716610648.4585,
-      "hash": "6ad3eef2bd80a808e615996951d4b7df04968491f70ea4ff1e04f4ae8ea2c5c6",
+      "size": 43784,
+      "mtimeMs": 1796718416824.7832,
+      "hash": "b726b0576170e4d5e27223315d8fba53a0a6212326cef155cb0a99201eaade90",
       "locators": [
         {
           "kind": "class",
           "name": ".product-detail-page",
+          "line": 17
+        },
+        {
+          "kind": "class",
+          "name": ".punch-recycling-product-page",
           "line": 17
         },
         {
@@ -4593,11 +4598,6 @@
           "kind": "class",
           "name": ".detail-highlights",
           "line": 213
-        },
-        {
-          "kind": "class",
-          "name": ".detail-highlight",
-          "line": 214
         }
       ]
     },

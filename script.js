@@ -1477,8 +1477,67 @@ function initProductAppMarquee() {
   });
 }
 
+/* ========================================================================
+   MONO-LAYER PRODUCT IMAGE GALLERY
+   ======================================================================== */
+function initMonoLayerGallery() {
+  const gallery = document.querySelector('.mono-layer-product-page .mono-layer-gallery-stage');
+  const mainImage = document.querySelector('.mono-layer-product-page #detailMainImage');
+  const thumbnails = Array.from(document.querySelectorAll('.mono-layer-product-page .mono-layer-thumbnail'));
+  if (!gallery || !mainImage || thumbnails.length < 2) return;
+
+  let activeIndex = 0;
+  let intervalId = null;
+
+  const stop = () => {
+    if (intervalId) window.clearInterval(intervalId);
+    intervalId = null;
+  };
+
+  const showImage = (index, restart = true) => {
+    activeIndex = (index + thumbnails.length) % thumbnails.length;
+    const thumbnail = thumbnails[activeIndex];
+
+    mainImage.classList.add('is-switching');
+    window.setTimeout(() => {
+      mainImage.src = thumbnail.dataset.image || mainImage.src;
+      mainImage.alt = thumbnail.dataset.alt || '';
+      mainImage.classList.remove('is-switching');
+    }, 160);
+
+    thumbnails.forEach((item, itemIndex) => {
+      const isActive = itemIndex === activeIndex;
+      item.classList.toggle('is-active', isActive);
+      item.setAttribute('aria-pressed', String(isActive));
+    });
+
+    if (restart) {
+      stop();
+      intervalId = window.setInterval(() => showImage(activeIndex + 1, false), 4500);
+    }
+  };
+
+  thumbnails.forEach((thumbnail, index) => {
+    thumbnail.addEventListener('click', () => showImage(index));
+  });
+
+  gallery.addEventListener('mouseenter', stop);
+  gallery.addEventListener('mouseleave', () => showImage(activeIndex, true));
+  gallery.addEventListener('focusin', stop);
+  gallery.addEventListener('focusout', (event) => {
+    if (!gallery.contains(event.relatedTarget)) showImage(activeIndex, true);
+  });
+
+  showImage(0, false);
+  intervalId = window.setInterval(() => showImage(activeIndex + 1, false), 4500);
+}
+
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initProductAppMarquee);
+  document.addEventListener('DOMContentLoaded', () => {
+    initProductAppMarquee();
+    initMonoLayerGallery();
+  });
 } else {
   initProductAppMarquee();
+  initMonoLayerGallery();
 }

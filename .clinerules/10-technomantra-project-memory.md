@@ -4,9 +4,9 @@
 
 - Workspace: bioyug
 - Technology: HTML/CSS/JavaScript
-- Active file at refresh: index.html
+- Active file at refresh: None
 - Local code graph: 15 files · 12 edges · 0 matched flows
-- Refreshed: 2026-12-08T07:47:31.494Z
+- Refreshed: 2026-12-08T08:33:41.842Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static
@@ -37,8 +37,8 @@
 - .vscode/settings.json
 
 ## High-value project files
-- index.html
 - .vscode/settings.json
+- index.html
 - pages/about.html
 - pages/application.html
 - pages/contact.html
