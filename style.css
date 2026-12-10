@@ -5588,3 +5588,169 @@ main {
     height: 24px;
   }
 }
+
+/* ==========================================================================
+   OUR TRUSTED CLIENTS SECTION (#clients) — SIDE-SCROLLING LOGO MARQUEE
+   ========================================================================== */
+.clients-section {
+  position: relative;
+  padding: 54px 0 58px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fcf6 50%, #ffffff 100%);
+  border-top: 1px solid rgba(72, 184, 24, 0.12);
+  overflow: hidden;
+}
+
+.clients-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.clients-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 34px;
+}
+
+.clients-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #0b3e76;
+  margin-bottom: 8px;
+}
+
+.clients-eyebrow svg {
+  width: 17px;
+  height: 17px;
+  color: #48b818;
+}
+
+.clients-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 2.8vw, 38px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+.clients-title__blue {
+  color: #0b2c5c;
+}
+
+.clients-title__green {
+  color: #278613;
+}
+
+.clients-subtitle {
+  font-size: 15px;
+  line-height: 1.58;
+  color: #465a72;
+  margin: 0 auto 14px;
+}
+
+.clients-divider {
+  display: inline-block;
+  width: 54px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #64d224, #288512);
+}
+
+.clients-marquee {
+  overflow: hidden;
+  width: 100%;
+  padding: 10px 0 14px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+}
+
+.clients-track {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  width: max-content;
+  animation: clientLogosScroll 24s linear infinite;
+  will-change: transform;
+}
+
+.clients-marquee:hover .clients-track {
+  animation-play-state: paused;
+}
+
+@keyframes clientLogosScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.client-logo-card {
+  flex: 0 0 220px;
+  width: 220px;
+  height: 110px;
+  padding: 18px 24px;
+  border-radius: 18px;
+  border: 1px solid #d7e8d6;
+  background: #ffffff;
+  box-shadow: 0 10px 24px rgba(15, 52, 48, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.client-logo-card:hover {
+  transform: translateY(-4px);
+  border-color: #79d164;
+  box-shadow: 0 16px 32px rgba(34, 118, 22, 0.12);
+}
+
+.client-logo-card img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .clients-section {
+    padding: 38px 0 42px;
+  }
+
+  .clients-container {
+    padding: 0 16px;
+  }
+
+  .clients-header {
+    margin-bottom: 22px;
+  }
+
+  .clients-title {
+    font-size: clamp(22px, 5.8vw, 27px);
+  }
+
+  .clients-subtitle {
+    font-size: 13.8px;
+  }
+
+  .clients-track {
+    gap: 14px;
+    animation-duration: 18s;
+  }
+
+  .client-logo-card {
+    flex: 0 0 164px;
+    width: 164px;
+    height: 86px;
+    padding: 14px 16px;
+    border-radius: 14px;
+  }
+}
