@@ -1509,9 +1509,9 @@ function initProductAppMarquee() {
    MONO-LAYER PRODUCT IMAGE GALLERY
    ======================================================================== */
 function initMonoLayerGallery() {
-  const gallery = document.querySelector('.mono-layer-product-page .mono-layer-gallery-stage');
-  const mainImage = document.querySelector('.mono-layer-product-page #detailMainImage');
-  const thumbnails = Array.from(document.querySelectorAll('.mono-layer-product-page .mono-layer-thumbnail'));
+  const gallery = document.querySelector('.product-detail-page .mono-layer-gallery-stage');
+  const mainImage = document.querySelector('.product-detail-page #detailMainImage');
+  const thumbnails = Array.from(document.querySelectorAll('.product-detail-page .mono-layer-thumbnail'));
   if (!gallery || !mainImage || thumbnails.length < 2) return;
 
   let activeIndex = 0;
@@ -1563,11 +1563,135 @@ if (document.readyState === 'loading') {
     initProductAppMarquee();
     initMonoLayerGallery();
     initScrollToTop();
+    initDynamicProductsNav();
   });
 } else {
   initProductAppMarquee();
   initMonoLayerGallery();
   initScrollToTop();
+  initDynamicProductsNav();
+}
+
+/* ==========================================================================
+   DYNAMIC PRODUCTS SYNC (HEADER DROPDOWN & QUOTE SELECT)
+   ========================================================================== */
+function initDynamicProductsNav() {
+  const desktopMenu = document.querySelector('#productsDropdown .dropdown-menu');
+  const mobileMenu = document.getElementById('mobileProductsMenu');
+  const eqMachine = document.getElementById('eqMachine');
+  if (!desktopMenu && !mobileMenu && !eqMachine) return;
+
+  const esc = (s) =>
+    String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+
+  const apiUrls = [
+    'http://127.0.0.1:8000/api/products',
+    '/api/products',
+    'backend/public/api/products',
+    '../backend/public/api/products',
+    '../../backend/public/api/products',
+  ];
+
+  (async () => {
+    for (const url of apiUrls) {
+      try {
+        const res = await fetch(url, { mode: 'cors' });
+        if (!res.ok) continue;
+        const payload = await res.json();
+        if (!payload || !payload.success || !Array.isArray(payload.data) || !payload.data.length) continue;
+
+        const staticSlugs = new Set([
+          'mono-layer-blown-film-plant',
+          'two-layer-blown-film-plant',
+          'bottom-sealing-cutting-machine',
+          'handle-punching-machine',
+          'punch-waste-recycling-machine',
+        ]);
+        const extras = payload.data.filter((p) => !staticSlugs.has(p.slug));
+
+        if (desktopMenu && extras.length) {
+          extras.forEach((p) => {
+            if (!desktopMenu.querySelector(`a[href="${p.detail_url}"]`)) {
+              const li = document.createElement('li');
+              li.innerHTML = `<a href="${esc(p.detail_url)}" class="dropdown-link">${esc(p.name)}</a>`;
+              desktopMenu.appendChild(li);
+            }
+          });
+        }
+        if (mobileMenu && extras.length) {
+          extras.forEach((p) => {
+            if (!mobileMenu.querySelector(`a[href="${p.detail_url}"]`)) {
+              const a = document.createElement('a');
+              a.href = p.detail_url;
+              a.textContent = p.name;
+              mobileMenu.appendChild(a);
+            }
+          });
+        }
+        if (eqMachine) {
+          const currentVal = eqMachine.value;
+          eqMachine.innerHTML =
+            '<option value="">Machine Model Required *</option>' +
+            payload.data.map((p) => `<option value="${esc(p.name)}">${esc(p.name)}</option>`).join('');
+          if (currentVal) eqMachine.value = currentVal;
+        }
+
+        // Sync extra thumbnail images onto static & dynamic product detail pages
+        const mainImg = document.getElementById('detailMainImage');
+        if (mainImg && document.body.classList.contains('product-detail-page')) {
+          const pathParts = window.location.pathname.split('/').filter(Boolean);
+          const lastSeg = (pathParts[pathParts.length - 1] || '').replace(/\.html$/i, '');
+          const matched = payload.data.find((p) => p.slug === lastSeg);
+          if (matched && Array.isArray(matched.gallery_urls) && matched.gallery_urls.length > 1) {
+            const box = mainImg.closest('.product-main-image');
+            if (box) {
+              let stage = box.querySelector('.mono-layer-gallery-stage');
+              if (!stage) {
+                box.style.padding = '28px 18px 24px';
+                stage = document.createElement('div');
+                stage.className = 'mono-layer-gallery-stage';
+                stage.style.cssText = 'position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:min(100%,760px);height:100%;';
+                const frame = document.createElement('div');
+                frame.className = 'mono-layer-main-frame';
+                frame.style.cssText = 'display:grid;place-items:center;width:min(100%,640px);height:380px;padding:14px 22px;border:1px solid rgba(139,197,205,0.38);border-radius:20px;background:rgba(255,255,255,0.54);box-shadow:inset 0 0 0 3px rgba(255,255,255,0.42),0 10px 24px rgba(17,52,70,0.06);overflow:hidden;';
+                mainImg.style.cssText = 'width:100%;height:100%;max-height:344px;object-fit:contain;';
+                mainImg.parentNode.insertBefore(stage, mainImg);
+                frame.appendChild(mainImg);
+                stage.appendChild(frame);
+              }
+              let thumbs = stage.querySelector('.mono-layer-thumbnails');
+              if (!thumbs) {
+                thumbs = document.createElement('div');
+                thumbs.className = 'mono-layer-thumbnails';
+                thumbs.setAttribute('role', 'list');
+                stage.appendChild(thumbs);
+              }
+              thumbs.style.cssText = 'display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;width:100%;margin-top:8px;';
+              thumbs.innerHTML = matched.gallery_urls
+                .map(
+                  (u, i) => `
+                  <button class="mono-layer-thumbnail ${i === 0 ? 'is-active' : ''}" type="button" role="listitem"
+                    data-image="${esc(u)}" data-alt="${esc(matched.name)}"
+                    aria-label="Show view ${i + 1}" aria-pressed="${i === 0 ? 'true' : 'false'}"
+                    style="flex:0 0 82px;width:82px;height:62px;padding:4px;border:1.5px solid ${i === 0 ? '#39ad24' : '#c9dfe2'};border-radius:10px;background:#fff;overflow:hidden;cursor:pointer;">
+                    <img src="${esc(u)}" alt="" style="width:100%;height:100%;max-height:52px;object-fit:contain;filter:none;" />
+                  </button>`
+                )
+                .join('');
+              initMonoLayerGallery();
+            }
+          }
+        }
+        return;
+      } catch (_) {
+        // Ignore if backend is offline and keep static menu
+      }
+    }
+  })();
 }
 
 /* ==========================================================================

@@ -5,6 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Product Categories — Bioyug Biodegradable Bag Making Machines</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
@@ -1093,6 +1095,82 @@
   </footer>
 
   <script src="../script.js"></script>
+  <script>
+    (() => {
+      const staticSlugs = new Set([
+        'mono-layer-blown-film-plant',
+        'two-layer-blown-film-plant',
+        'bottom-sealing-cutting-machine',
+        'handle-punching-machine',
+        'punch-waste-recycling-machine',
+      ]);
+      const grid = document.querySelector('#productCategories .prod-cat-grid');
+      if (!grid) return;
+
+      const esc = (s) =>
+        String(s || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+
+      const loadExtraProducts = async () => {
+        for (const url of ['http://127.0.0.1:8000/api/products', '../backend/public/api/products']) {
+          try {
+            const res = await fetch(url, { mode: 'cors' });
+            if (!res.ok) continue;
+            const payload = await res.json();
+            if (!payload || !payload.success || !Array.isArray(payload.data)) continue;
+
+            const extras = payload.data.filter((p) => !staticSlugs.has(p.slug));
+            extras.forEach((p) => {
+              const card = document.createElement('article');
+              card.className = 'prod-cat-card';
+              const specsHtml = (p.stats || [])
+                .slice(0, 3)
+                .map(
+                  (st) => `
+                  <li>
+                    <span class="prod-cat-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <div class="prod-cat-spec-stack">
+                      <span class="prod-cat-spec-label">${esc(st.label)}</span>
+                      <span class="prod-cat-spec-val">${esc(st.value)}</span>
+                    </div>
+                  </li>`
+                )
+                .join('');
+
+              card.innerHTML = `
+                <div class="prod-cat-thumb prod-cat-thumb--contain">
+                  <span class="prod-cat-badge" aria-hidden="true"></span>
+                  ${p.tag ? `<span class="prod-cat-tag">${esc(p.tag)}</span>` : ''}
+                  <img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy" />
+                </div>
+                <div class="prod-cat-body">
+                  <h3 class="prod-cat-title">${esc(p.name)}</h3>
+                  <ul class="prod-cat-specs">${specsHtml}</ul>
+                  <div class="prod-cat-actions">
+                    <a href="${esc(p.detail_url)}" class="prod-cat-btn">
+                      <span>View Details</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                  </div>
+                </div>
+              `;
+              grid.appendChild(card);
+            });
+            return;
+          } catch (_) {
+            // Ignore offline backend
+          }
+        }
+      };
+
+      loadExtraProducts();
+    })();
+  </script>
 </body>
 
 </html>
