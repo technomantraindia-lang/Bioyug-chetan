@@ -1562,8 +1562,41 @@ if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', () => {
     initProductAppMarquee();
     initMonoLayerGallery();
+    initScrollToTop();
   });
 } else {
   initProductAppMarquee();
   initMonoLayerGallery();
+  initScrollToTop();
+}
+
+/* ==========================================================================
+   BACK TO TOP FLOATING BUTTON (ALL PAGES)
+   ========================================================================== */
+function initScrollToTop() {
+  if (document.getElementById('bioyugScrollTopBtn')) return;
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.id = 'bioyugScrollTopBtn';
+  btn.className = 'scroll-top-btn';
+  btn.setAttribute('aria-label', 'Scroll back to top');
+  btn.setAttribute('title', 'Back to top');
+  btn.innerHTML =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<polyline points="18 15 12 9 6 15"></polyline>' +
+    '</svg>';
+
+  document.body.appendChild(btn);
+
+  const toggleVisibility = () => {
+    btn.classList.toggle('is-visible', window.scrollY > 320);
+  };
+
+  window.addEventListener('scroll', toggleVisibility, { passive: true });
+  toggleVisibility();
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
 }
