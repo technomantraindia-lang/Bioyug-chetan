@@ -5354,6 +5354,37 @@
     grid-template-columns: 1fr;
   }
 
+  .about-kpi-grid {
+    gap: 10px;
+  }
+
+  .about-kpi-card {
+    padding: 10px 14px;
+    gap: 12px;
+    border-radius: 13px;
+    border-left-width: 3.5px;
+  }
+
+  .about-kpi-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .about-kpi-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .about-kpi-val {
+    font-size: 16px;
+    margin-bottom: 1px;
+  }
+
+  .about-kpi-label {
+    font-size: 11.8px;
+  }
+
   .about-pillars-grid {
     gap: 18px;
     max-width: 390px;
