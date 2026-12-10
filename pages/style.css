@@ -1060,6 +1060,10 @@
   background: linear-gradient(135deg, #f58529 0%, #dd2a7b 52%, #8134af 100%);
 }
 
+.contact-social-tile--fb {
+  background: #1877f2;
+}
+
 .contact-social-tile--yt {
   background: #ff0000;
 }
