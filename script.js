@@ -1238,29 +1238,8 @@ function initEnquiryPopup() {
                 <input type="tel" id="eqPhone" name="phone" placeholder="Mobile Number *" required aria-label="Mobile Number" />
               </div>
 
-              <!-- Industry / Application * -->
-              <div class="enquiry-field enquiry-field--select">
-                <span class="enquiry-field-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M2 22V9l6 4V9l6 4V4h8v18H2zm14-14v2h2V8h-2zm0 4v2h2v-2h-2zm0 4v2h2v-2h-2z" />
-                  </svg>
-                </span>
-                <select id="eqApplication" name="application" aria-label="Industry / Application" required>
-                  <option value="">Industry / Application *</option>
-                  <option value="Biodegradable Carry Bags">Biodegradable Carry Bags</option>
-                  <option value="Compostable Grocery & Retail Rolls">Compostable Grocery &amp; Retail Rolls</option>
-                  <option value="Garbage & Waste Collection Bags">Garbage &amp; Waste Collection Bags</option>
-                  <option value="Garment & E-Commerce Packaging">Garment &amp; E-Commerce Packaging</option>
-                </select>
-                <span class="enquiry-select-arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9" />
-                  </svg>
-                </span>
-              </div>
-
               <!-- Location (City) * -->
-              <div class="enquiry-field">
+              <div class="enquiry-field enquiry-field--full">
                 <span class="enquiry-field-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
@@ -1278,14 +1257,15 @@ function initEnquiryPopup() {
                 </span>
                 <div class="enquiry-model-label-stack">
                   <span class="enquiry-model-heading" id="eqModelHeading">Machine Model Required *</span>
-                  <span class="enquiry-model-hint" id="eqModelHint">e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder</span>
+                  <span class="enquiry-model-hint" id="eqModelHint">Select the biodegradable / compostable machine you need</span>
                 </div>
                 <select id="eqMachine" name="machine" aria-label="Machine Model Required" required>
                   <option value="">Machine Model Required *</option>
-                  <option value="AE-2035 (35mm Screw Blown Film Plant)">AE-2035 (35mm Screw Blown Film Plant)</option>
-                  <option value="AE-2040 (40mm Screw Blown Film Plant)">AE-2040 (40mm Screw Blown Film Plant)</option>
-                  <option value="AE-2045 (45mm Screw Blown Film Plant)">AE-2045 (45mm Screw Blown Film Plant)</option>
-                  <option value="Rotating Die / Bio Die Head / Double Winder">Optional Attachments (Rotating Die / Bio Die / Double Winder)</option>
+                  <option value="Biodegradable / Compostable Mono Layer Blown Film Plant">Biodegradable / Compostable Mono Layer Blown Film Plant</option>
+                  <option value="Biodegradable / Compostable Two Layer Blown Film Plant">Biodegradable / Compostable Two Layer Blown Film Plant</option>
+                  <option value="Bottom Sealing Cutting Machine">Bottom Sealing Cutting Machine</option>
+                  <option value="Bag Handle Punching Machine">Bag Handle Punching Machine</option>
+                  <option value="Compostable Punch Waste Recycling Machine">Compostable Punch Waste Recycling Machine</option>
                 </select>
                 <span class="enquiry-select-arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1294,14 +1274,14 @@ function initEnquiryPopup() {
                 </span>
               </div>
 
-              <!-- Your Requirement / Project Details * -->
+              <!-- Your Requirement / Project Details (Optional) -->
               <div class="enquiry-field enquiry-field--full enquiry-field--textarea">
                 <span class="enquiry-field-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
                   </svg>
                 </span>
-                <textarea id="eqMessage" name="message" rows="4" placeholder="Your Requirement / Project Details *" required aria-label="Your Requirement or Project Details"></textarea>
+                <textarea id="eqMessage" name="message" rows="4" placeholder="Your Requirement / Project Details (Optional)" aria-label="Your Requirement or Project Details"></textarea>
               </div>
             </div>
 
@@ -1342,7 +1322,7 @@ function initEnquiryPopup() {
     if (!modelHintEl || !machineSelect) return;
     modelHintEl.textContent = machineSelect.value
       ? machineSelect.value
-      : 'e.g. AE-2035, AE-2040, AE-2045, Rotating Die, Double Winder';
+      : 'Select the biodegradable / compostable machine you need';
   };
 
   if (machineSelect) {
@@ -1358,25 +1338,35 @@ function initEnquiryPopup() {
     }
     if (statusEl) statusEl.hidden = true;
 
-    if (opts.machine && machineSelect) {
-      const match = Array.from(machineSelect.options).find(
-        (o) => o.value && (o.value === opts.machine || o.value.includes(opts.machine) || opts.machine.includes(o.value))
-      );
+    if (machineSelect) {
+      let targetMachine = opts.machine || '';
+      if (!targetMachine) {
+        targetMachine = document.getElementById('detailBannerTitle')?.textContent?.trim() || '';
+      }
+      const match = targetMachine
+        ? Array.from(machineSelect.options).find(
+            (o) =>
+              o.value &&
+              (o.value.toLowerCase() === targetMachine.toLowerCase() ||
+                o.value.toLowerCase().includes(targetMachine.toLowerCase()) ||
+                targetMachine.toLowerCase().includes(o.value.toLowerCase()))
+          )
+        : null;
       if (match) {
         machineSelect.value = match.value;
-        syncModelHint();
+      } else if (!machineSelect.value && machineSelect.options.length > 1) {
+        machineSelect.value = machineSelect.options[1].value;
       }
-    }
-    if (opts.application && appSelect) {
-      const appMatch = Array.from(appSelect.options).find(
-        (o) => o.value && o.value.toLowerCase().includes(opts.application.toLowerCase())
-      );
-      if (appMatch) appSelect.value = appMatch.value;
+      syncModelHint();
     }
 
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
-    if (nameInput) nameInput.focus();
+    setTimeout(() => {
+      if (nameInput) {
+        nameInput.focus();
+      }
+    }, 30);
   };
 
   const closeModal = () => {
@@ -1393,11 +1383,50 @@ function initEnquiryPopup() {
     if (e.key === 'Escape' && !modal.hidden) closeModal();
   });
 
-  // Trigger popup from Get a Quote buttons across Header, Hero & CTA Banner
-  document.querySelectorAll('.btn-quote, .cta-btn--primary, .hero-cta').forEach((trigger) => {
+  const focusContactInlineForm = () => {
+    const inquirySection = document.getElementById('inquirySection');
+    const inqName = document.getElementById('inqName');
+    if (inquirySection) {
+      inquirySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    if (inqName) {
+      setTimeout(() => {
+        inqName.focus({ preventScroll: true });
+      }, 320);
+    }
+  };
+
+  // Auto-focus inline enquiry form if landing directly on contact.html#inquirySection
+  if (document.getElementById('contactInquiryForm') && window.location.hash === '#inquirySection') {
+    setTimeout(focusContactInlineForm, 120);
+  }
+
+  // Trigger popup (or inline form on Contact page) from Get a Quote buttons across all pages
+  const quoteTriggerSelector = [
+    '.btn-quote',
+    '.cta-btn--primary',
+    '.hero-cta',
+    '.detail-primary-action',
+    '.spec-modal-quote',
+    'a[href*="#inquirySection"]',
+    'a[href*="#get-quote"]',
+  ].join(', ');
+
+  document.querySelectorAll(quoteTriggerSelector).forEach((trigger) => {
+    if (trigger.dataset.bioyugQuoteBound) return;
+    trigger.dataset.bioyugQuoteBound = '1';
     trigger.addEventListener('click', (e) => {
       e.preventDefault();
-      openModal();
+      if (document.getElementById('contactInquiryForm')) {
+        focusContactInlineForm();
+        return;
+      }
+      const detailTitle = document.getElementById('detailBannerTitle')?.textContent?.trim();
+      const specTitle = trigger.classList.contains('spec-modal-quote')
+        ? document.getElementById('specModalTitle')?.textContent?.trim()
+        : '';
+      const targetMachine = detailTitle || specTitle;
+      openModal(targetMachine ? { machine: targetMachine } : {});
     });
   });
 
@@ -1428,12 +1457,11 @@ function initEnquiryPopup() {
     const companyVal = (document.getElementById('eqCompany')?.value || '').trim();
     const emailVal = (document.getElementById('eqEmail')?.value || '').trim();
     const phoneVal = (document.getElementById('eqPhone')?.value || '').trim();
-    const appVal = appSelect ? appSelect.value : '';
     const cityVal = (document.getElementById('eqCity')?.value || '').trim();
     const machineVal = machineSelect ? machineSelect.value : '';
     const msgVal = (document.getElementById('eqMessage')?.value || '').trim();
 
-    if (!nameVal || !companyVal || !emailVal || !phoneVal || !appVal || !cityVal || !machineVal || !msgVal) {
+    if (!nameVal || !companyVal || !emailVal || !phoneVal || !cityVal || !machineVal) {
       statusEl.hidden = false;
       statusEl.className = 'enquiry-status is-error';
       statusEl.textContent = 'Please fill in all required (*) fields before submitting your enquiry.';
