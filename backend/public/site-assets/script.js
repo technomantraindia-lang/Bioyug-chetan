@@ -1,11 +1,19 @@
 document.addEventListener('DOMContentLoaded', () => {
-  initHeaderNavigation();
-  initHeroSustainabilityJourney();
-  initProductSpecsModal();
-  initScrollSectionReveals();
-  initApplicationsShowcase();
-  initTestimonialsSlider();
-  initEnquiryPopup();
+  [
+    initHeaderNavigation,
+    initHeroSustainabilityJourney,
+    initProductSpecsModal,
+    initScrollSectionReveals,
+    initApplicationsShowcase,
+    initTestimonialsSlider,
+    initEnquiryPopup,
+  ].forEach((fn) => {
+    try {
+      fn();
+    } catch (_) {
+      // Prevent any page-specific section from blocking global UI
+    }
+  });
 });
 
 /* ==========================================================================
