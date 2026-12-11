@@ -261,10 +261,23 @@ ul {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
+  margin-left: -42px;
+}
+
+@media (max-width: 1260px) {
+  .brand-link {
+    margin-left: -18px;
+  }
+}
+
+@media (max-width: 680px) {
+  .brand-link {
+    margin-left: -8px;
+  }
 }
 
 .brand-logo-img {
-  width: 276px;
+  width: 230px;
   height: auto;
   display: block;
   object-fit: contain;
@@ -4583,7 +4596,7 @@ main {
   }
 
   .brand-logo-img {
-    width: 230px;
+    width: 185px;
     height: auto;
   }
 
@@ -4657,7 +4670,7 @@ main {
   }
 
   .brand-logo-img {
-    width: 190px;
+    width: 155px;
     height: auto;
   }
 
