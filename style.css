@@ -383,42 +383,35 @@ ul {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  background: linear-gradient(135deg, #62d42c 0%, #2e9a14 58%, #1d700a 100%);
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 58' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='leafTop' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236bd92e'/%3E%3Cstop offset='55%25' stop-color='%2333a116'/%3E%3Cstop offset='100%25' stop-color='%231e750b'/%3E%3C/linearGradient%3E%3ClinearGradient id='leafBot' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2356c421'/%3E%3Cstop offset='100%25' stop-color='%23176007'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M2,27.5 L15,27.5 C38,7 82,2 126,3 C166,4 198,17 218,29 C198,41 166,54 126,55 C82,56 38,51 15,30.5 L2,30.5 Z' fill='url(%23leafTop)' stroke='%23bdf58a' stroke-width='1.3'/%3E%3Cpath d='M15,29 C42,29 156,29 216,29 C196,40.5 165,53.5 126,54.5 C82,55.5 38,50.5 15,29 Z' fill='url(%23leafBot)' opacity='0.88'/%3E%3Cg stroke='%23d8ffad' stroke-linecap='round' fill='none' opacity='0.28'%3E%3Cpath d='M4,29 L213,29' stroke-width='1.6'/%3E%3Cpath d='M52,29 C64,19 76,12 92,7' stroke-width='1.1'/%3E%3Cpath d='M84,29 C96,19 109,12 125,7' stroke-width='1.1'/%3E%3Cpath d='M116,29 C128,20 140,14 155,9' stroke-width='1.1'/%3E%3Cpath d='M148,29 C159,21 170,16 182,13' stroke-width='1.0'/%3E%3Cpath d='M52,29 C64,39 76,46 92,51' stroke-width='1.1'/%3E%3Cpath d='M84,29 C96,39 109,46 125,51' stroke-width='1.1'/%3E%3Cpath d='M116,29 C128,38 140,44 155,49' stroke-width='1.1'/%3E%3Cpath d='M148,29 C159,37 170,42 182,45' stroke-width='1.0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
   color: var(--white);
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 600;
-  padding: 11px 24px;
-  border-radius: 4px 26px 4px 26px;
-  border: 1.5px solid rgba(206, 248, 162, 0.55);
-  box-shadow:
-    0 6px 18px rgba(46, 154, 20, 0.32),
-    inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  padding: 13px 34px 13px 38px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 5px 12px rgba(34, 128, 14, 0.34));
   white-space: nowrap;
-  overflow: hidden;
-  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
-}
-
-.btn-quote::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, transparent 48%);
-  pointer-events: none;
+  text-shadow: 0 1px 2px rgba(10, 48, 4, 0.45);
+  transition: transform var(--transition), filter var(--transition);
 }
 
 .btn-quote svg {
-  width: 16px;
-  height: 16px;
+  width: 15px;
+  height: 15px;
   flex-shrink: 0;
 }
 
 .btn-quote:hover {
-  background: linear-gradient(135deg, #54c422 0%, #25840f 58%, #165e07 100%);
-  transform: translateY(-2px);
-  box-shadow:
-    0 10px 24px rgba(36, 130, 14, 0.42),
-    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  background-color: transparent;
+  transform: translateY(-2px) scale(1.02);
+  filter: drop-shadow(0 8px 18px rgba(34, 128, 14, 0.48)) brightness(1.04);
 }
 
 /* ==========================================================================
@@ -4595,7 +4588,7 @@ main {
   }
 
   .btn-quote {
-    padding: 10px 18px;
+    padding: 12px 28px 12px 32px;
     font-size: 13.5px;
   }
 }
