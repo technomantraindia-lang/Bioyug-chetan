@@ -380,18 +380,31 @@ ul {
 }
 
 .btn-quote {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  background: linear-gradient(135deg, #0a4e94 0%, #0b5cb0 100%);
+  background: linear-gradient(135deg, #62d42c 0%, #2e9a14 58%, #1d700a 100%);
   color: var(--white);
   font-size: 14.5px;
   font-weight: 600;
-  padding: 11px 23px;
-  border-radius: 9999px;
-  box-shadow: 0 4px 14px rgba(10, 78, 148, 0.25);
+  padding: 11px 24px;
+  border-radius: 4px 26px 4px 26px;
+  border: 1.5px solid rgba(206, 248, 162, 0.55);
+  box-shadow:
+    0 6px 18px rgba(46, 154, 20, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.38);
   white-space: nowrap;
+  overflow: hidden;
   transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.btn-quote::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, transparent 48%);
+  pointer-events: none;
 }
 
 .btn-quote svg {
@@ -401,9 +414,11 @@ ul {
 }
 
 .btn-quote:hover {
-  background: linear-gradient(135deg, #083e77 0%, #094d94 100%);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(10, 78, 148, 0.34);
+  background: linear-gradient(135deg, #54c422 0%, #25840f 58%, #165e07 100%);
+  transform: translateY(-2px);
+  box-shadow:
+    0 10px 24px rgba(36, 130, 14, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
 /* ==========================================================================
