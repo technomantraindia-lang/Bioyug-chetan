@@ -660,7 +660,7 @@ function initApplicationsShowcase() {
 
   const APP_NAMES = [
     'Shopping Bags',
-    'Roll Bags',
+    'Bag on Roll',
     'Garbage Bags',
     'Carry Bags',
     'Waste Collection Bags',
