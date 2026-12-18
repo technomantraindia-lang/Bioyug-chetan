@@ -93,6 +93,7 @@
                   <li><a href="/pages/products/bottom-sealing-cutting-machine.html" class="dropdown-link">Bottom Sealing Cutting Machine</a></li>
                   <li><a href="/pages/products/handle-punching-machine.html" class="dropdown-link">Bag Handle Punching Machine</a></li>
                   <li><a href="/pages/products/punch-waste-recycling-machine.html" class="dropdown-link">Compostable Punch Waste Recycling Machine</a></li>
+                                  <li><a href="/pages/raw-material.html" class="dropdown-link">Raw Material</a></li>
                 </ul>
               </li>
               <li class="nav-item"><a href="/pages/application.html" class="nav-link" data-nav="applications">Applications</a></li>
@@ -134,6 +135,7 @@
               <a href="/pages/products/bottom-sealing-cutting-machine.html">Bottom Sealing Cutting Machine</a>
               <a href="/pages/products/handle-punching-machine.html">Bag Handle Punching Machine</a>
               <a href="/pages/products/punch-waste-recycling-machine.html">Compostable Punch Waste Recycling Machine</a>
+                          <a href="/pages/raw-material.html">Raw Material</a>
             </div>
           </li>
           <li><a href="/pages/application.html" class="mobile-nav-link">Applications</a></li>
